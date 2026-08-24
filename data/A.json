@@ -1,0 +1,746 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-23T13:35:30+00:00",
+  "corpus": {
+    "id": "A",
+    "description": "Site produit SaaS en phase de lancement, faible volume, stack Laravel rendu serveur",
+    "pays": "TN (éditeur), hébergement FR, pages publiées en FR et EN",
+    "secteur": "SaaS B2B (audit SEO)",
+    "stack": "Laravel 13 + Blade rendu serveur, nginx, PHP-FPM",
+    "cdn": "no",
+    "pages_indexables_ordre": "135 URL au sitemap",
+    "distinct_2xx_paths_classic_crawlers": 21,
+    "distinct_2xx_paths_capped": 0,
+    "distinct_2xx_paths_cap": 2000000,
+    "log_format": "nginx combined",
+    "source_count": 1,
+    "source_label": "journal d'hôte virtuel dédié"
+  },
+  "window": {
+    "requested_from": null,
+    "requested_to": null,
+    "observed_first": "2026-08-21T17:53:54+00:00",
+    "observed_last": "2026-08-23T12:20:47+00:00",
+    "observed_days": 1.7687,
+    "calendar_days_with_traffic": 3
+  },
+  "parsing": {
+    "lines_read": 3763,
+    "lines_unparsed": 0,
+    "lines_out_of_window": 0,
+    "requests": 3763,
+    "unclassified_ua_dropped_requests": 0,
+    "requests_without_user_agent": 20,
+    "requests_from_observer_tooling": 132,
+    "unparsed_share": 0.0,
+    "unparsed_samples": [],
+    "unclassified_ua_cap": 150000,
+    "unclassified_ua_kept_distinct": 24,
+    "unclassified_ua_dropped_distinct": 0
+  },
+  "verification_setup": {
+    "rdns_enabled": true,
+    "rdns_cap": 25000,
+    "rdns_addresses_capped": 0,
+    "rdns_addresses_resolved": 148,
+    "missing_range_files": [],
+    "range_manifest": {
+      "anthropic-bots": {
+        "creation_time_declared": "2026-08-18T23:56:36Z",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 26,
+        "sha256": "8b2b107cbf0a92b3e2efecbb549a7a7d61b262fa18994af5f432c2d282c3ff94",
+        "url": "https://claude.com/crawling/bots.json"
+      },
+      "apple-applebot": {
+        "creation_time_declared": "2026-07-31T10:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:33+00:00",
+        "http_status": 200,
+        "prefix_count": 33,
+        "sha256": "b845bdfb29aae14da031eab82d7f366dd295f8ea4bc4ef5fe3ce850c94b779b8",
+        "url": "https://search.developer.apple.com/applebot.json"
+      },
+      "bing-bingbot": {
+        "creation_time_declared": "2024-01-03T10:00:00.121331",
+        "fetched_at": "2026-08-23T12:31:32+00:00",
+        "http_status": 200,
+        "prefix_count": 28,
+        "sha256": "a2d1cf229544205a24c61fb7c459408b1afe18f9fd5b172fe181f0eb73c1594d",
+        "url": "https://www.bing.com/toolbox/bingbot.json"
+      },
+      "duckduckgo-bot": {
+        "creation_time_declared": "2026-07-03T15:15:37.000000",
+        "fetched_at": "2026-08-23T12:31:28+00:00",
+        "http_status": 200,
+        "prefix_count": 481,
+        "sha256": "48937109ec4302510dc989139e54c7e100f6f30e59ccf8905cb6c2f3370e91f4",
+        "url": "https://duckduckgo.com/duckduckbot.json"
+      },
+      "google-googlebot": {
+        "creation_time_declared": "2026-08-21T14:45:42.000000",
+        "fetched_at": "2026-08-23T12:31:29+00:00",
+        "http_status": 200,
+        "prefix_count": 315,
+        "sha256": "4bd1b0dc8cadea554961e7b6013715ccad764eb330392818ca50d972536b4422",
+        "url": "https://developers.google.com/search/apis/ipranges/googlebot.json"
+      },
+      "google-special-crawlers": {
+        "creation_time_declared": "2026-08-21T14:46:19.000000",
+        "fetched_at": "2026-08-23T12:31:30+00:00",
+        "http_status": 200,
+        "prefix_count": 270,
+        "sha256": "8f0c91c7b414dfd2f01e1645441901f791c16cadd1a64215b62cbc728f611259",
+        "url": "https://developers.google.com/search/apis/ipranges/special-crawlers.json"
+      },
+      "google-user-triggered": {
+        "creation_time_declared": "2026-08-21T14:45:40.000000",
+        "fetched_at": "2026-08-23T12:31:31+00:00",
+        "http_status": 200,
+        "prefix_count": 1056,
+        "sha256": "d1909e3eeca1d80d5192b5856f70eed19ce597ed79fde3bc24aac61721bba734",
+        "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers.json"
+      },
+      "google-user-triggered-google": {
+        "creation_time_declared": "2026-08-21T14:45:49.000000",
+        "fetched_at": "2026-08-23T12:31:32+00:00",
+        "http_status": 200,
+        "prefix_count": 494,
+        "sha256": "929b9086ee9a29e83ff2a07e684410b6123e7551454b7f5034c4581b1d93c822",
+        "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers-google.json"
+      },
+      "openai-chatgpt-user": {
+        "creation_time_declared": "2026-08-14T20:03:38.055838",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 204,
+        "sha256": "812f11df46d6fcac5779082dba32f7e2d571673f72b3e63b10ef706a25420996",
+        "url": "https://openai.com/chatgpt-user.json"
+      },
+      "openai-gptbot": {
+        "creation_time_declared": "2025-10-30T11:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 21,
+        "sha256": "be778b84e1b5436be6ab9d6139ba2b3d6a98c1f581e038ec386e3a7d44cbfe50",
+        "url": "https://openai.com/gptbot.json"
+      },
+      "openai-searchbot": {
+        "creation_time_declared": "2026-01-02T11:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 35,
+        "sha256": "e757b3ed5b84ac71976c02f17d9a77385e7acaf5b50e17c7b60f7e5a9876f102",
+        "url": "https://openai.com/searchbot.json"
+      },
+      "perplexity-bot": {
+        "creation_time_declared": "2025-02-07T16:56:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 8,
+        "sha256": "2688b50802b42611b412f8ac3bc614248d0eab00d74f4ceda41cb78526bde6b2",
+        "url": "https://www.perplexity.ai/perplexitybot.json"
+      },
+      "perplexity-user": {
+        "creation_time_declared": "2025-10-17T10:17:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 4,
+        "sha256": "23e55350c44ac51a8a6e7ed786d861db8bc62886fd1cfc228dfa467127223e48",
+        "url": "https://www.perplexity.ai/perplexity-user.json"
+      }
+    }
+  },
+  "classes": {
+    "requests": {
+      "navigateur-presume": 3037,
+      "non-classe": 475,
+      "classique": 123,
+      "user-triggered": 11,
+      "search-index": 16,
+      "training": 101
+    },
+    "status_families": {
+      "navigateur-presume": {
+        "2": 2354,
+        "3": 275,
+        "4": 408
+      },
+      "non-classe": {
+        "2": 263,
+        "3": 109,
+        "4": 103
+      },
+      "classique": {
+        "2": 77,
+        "3": 19,
+        "4": 27
+      },
+      "user-triggered": {
+        "4": 6,
+        "2": 4,
+        "3": 1
+      },
+      "search-index": {
+        "4": 9,
+        "2": 7
+      },
+      "training": {
+        "4": 8,
+        "2": 93
+      }
+    }
+  },
+  "agents": {
+    "AhrefsBot": {
+      "class": "non-classe",
+      "operator": null,
+      "requests": 51,
+      "distinct_ips": 49,
+      "status_families": {
+        "2": 51
+      },
+      "identity_requests": {
+        "non-verifiable": 51
+      },
+      "identity_addresses": {
+        "non-verifiable": 49
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 21,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Amazonbot": {
+      "class": "training",
+      "operator": "amazon",
+      "requests": 4,
+      "distinct_ips": 4,
+      "status_families": {
+        "2": 4
+      },
+      "identity_requests": {
+        "verifie": 4
+      },
+      "identity_addresses": {
+        "verifie": 4
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Baiduspider": {
+      "class": "classique",
+      "operator": "baidu",
+      "requests": 11,
+      "distinct_ips": 1,
+      "status_families": {
+        "4": 8,
+        "2": 3
+      },
+      "identity_requests": {
+        "usurpation-presumee": 11
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 4,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": {
+        "requests": 11,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "Bingbot": {
+      "class": "classique",
+      "operator": "bing",
+      "requests": 23,
+      "distinct_ips": 10,
+      "status_families": {
+        "2": 15,
+        "4": 5,
+        "3": 3
+      },
+      "identity_requests": {
+        "verifie": 12,
+        "usurpation-presumee": 11
+      },
+      "identity_addresses": {
+        "verifie": 8,
+        "usurpation-presumee": 2
+      },
+      "requests_on_scanner_signature_paths": 1,
+      "distinct_address_blocks": 5,
+      "busiest_address_share_of_spoofed": {
+        "requests": 11,
+        "addresses": 2,
+        "busiest_share": 0.9091
+      }
+    },
+    "CCBot": {
+      "class": "training",
+      "operator": "commoncrawl",
+      "requests": 3,
+      "distinct_ips": 1,
+      "status_families": {
+        "4": 3
+      },
+      "identity_requests": {
+        "non-verifiable": 3
+      },
+      "identity_addresses": {
+        "non-verifiable": 1
+      },
+      "requests_on_scanner_signature_paths": 1,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "ChatGPT-User": {
+      "class": "user-triggered",
+      "operator": "openai",
+      "requests": 9,
+      "distinct_ips": 2,
+      "status_families": {
+        "4": 6,
+        "2": 2,
+        "3": 1
+      },
+      "identity_requests": {
+        "usurpation-presumee": 7,
+        "verifie": 2
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1,
+        "verifie": 1
+      },
+      "requests_on_scanner_signature_paths": 2,
+      "distinct_address_blocks": 2,
+      "busiest_address_share_of_spoofed": {
+        "requests": 7,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "ClaudeBot": {
+      "class": "training",
+      "operator": "anthropic",
+      "requests": 7,
+      "distinct_ips": 1,
+      "status_families": {
+        "4": 3,
+        "2": 4
+      },
+      "identity_requests": {
+        "usurpation-presumee": 7
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": {
+        "requests": 7,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "DuckDuckBot": {
+      "class": "classique",
+      "operator": "duckduckgo",
+      "requests": 3,
+      "distinct_ips": 1,
+      "status_families": {
+        "3": 2,
+        "2": 1
+      },
+      "identity_requests": {
+        "verifie": 3
+      },
+      "identity_addresses": {
+        "verifie": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "GPTBot": {
+      "class": "training",
+      "operator": "openai",
+      "requests": 4,
+      "distinct_ips": 2,
+      "status_families": {
+        "4": 2,
+        "2": 2
+      },
+      "identity_requests": {
+        "usurpation-presumee": 3,
+        "verifie": 1
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1,
+        "verifie": 1
+      },
+      "requests_on_scanner_signature_paths": 2,
+      "distinct_address_blocks": 2,
+      "busiest_address_share_of_spoofed": {
+        "requests": 3,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "Google-InspectionTool": {
+      "class": "user-triggered",
+      "operator": "google",
+      "requests": 2,
+      "distinct_ips": 1,
+      "status_families": {
+        "2": 2
+      },
+      "identity_requests": {
+        "verifie": 2
+      },
+      "identity_addresses": {
+        "verifie": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "GoogleOther": {
+      "class": "non-classe",
+      "operator": "google",
+      "requests": 4,
+      "distinct_ips": 2,
+      "status_families": {
+        "2": 4
+      },
+      "identity_requests": {
+        "verifie": 4
+      },
+      "identity_addresses": {
+        "verifie": 2
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Googlebot": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 70,
+      "distinct_ips": 10,
+      "status_families": {
+        "3": 14,
+        "2": 46,
+        "4": 10
+      },
+      "identity_requests": {
+        "verifie": 59,
+        "usurpation-presumee": 11
+      },
+      "identity_addresses": {
+        "verifie": 8,
+        "usurpation-presumee": 2
+      },
+      "requests_on_scanner_signature_paths": 4,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": {
+        "requests": 11,
+        "addresses": 2,
+        "busiest_share": 0.9091
+      }
+    },
+    "Googlebot-Image": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 3,
+      "distinct_ips": 1,
+      "status_families": {
+        "2": 3
+      },
+      "identity_requests": {
+        "usurpation-presumee": 3
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": {
+        "requests": 3,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "Meta-ExternalAgent": {
+      "class": "training",
+      "operator": "meta",
+      "requests": 83,
+      "distinct_ips": 48,
+      "status_families": {
+        "2": 83
+      },
+      "identity_requests": {
+        "non-verifiable": 83
+      },
+      "identity_addresses": {
+        "non-verifiable": 48
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "OAI-SearchBot": {
+      "class": "search-index",
+      "operator": "openai",
+      "requests": 13,
+      "distinct_ips": 5,
+      "status_families": {
+        "4": 7,
+        "2": 6
+      },
+      "identity_requests": {
+        "usurpation-presumee": 8,
+        "verifie": 5
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1,
+        "verifie": 4
+      },
+      "requests_on_scanner_signature_paths": 1,
+      "distinct_address_blocks": 5,
+      "busiest_address_share_of_spoofed": {
+        "requests": 8,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "PerplexityBot": {
+      "class": "search-index",
+      "operator": "perplexity",
+      "requests": 3,
+      "distinct_ips": 1,
+      "status_families": {
+        "4": 2,
+        "2": 1
+      },
+      "identity_requests": {
+        "usurpation-presumee": 3
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": {
+        "requests": 3,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "YandexBot": {
+      "class": "classique",
+      "operator": "yandex",
+      "requests": 13,
+      "distinct_ips": 9,
+      "status_families": {
+        "4": 4,
+        "2": 9
+      },
+      "identity_requests": {
+        "usurpation-presumee": 5,
+        "verifie": 8
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1,
+        "verifie": 8
+      },
+      "requests_on_scanner_signature_paths": 2,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": {
+        "requests": 5,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    }
+  },
+  "identity_cycling": {
+    "addresses_claiming_two_or_more_operators": 2,
+    "addresses_with_any_claim": 134,
+    "combinations": {
+      "Baiduspider + Bingbot + CCBot + ChatGPT-User + ClaudeBot + GPTBot + Googlebot + OAI-SearchBot + PerplexityBot + YandexBot": 1,
+      "Bingbot + Googlebot + Googlebot-Image": 1
+    }
+  },
+  "agentic_paths": {
+    "/.well-known/security.txt": {
+      "requests": 2,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.2 Safari/605.1.15",
+        "Mozilla/5.0 (compatible; xAI-SearchBot/1.0; +https://x.ai)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 1,
+        "navigateur-presume": 1
+      },
+      "days_seen": 2,
+      "first": "2026-08-21T20:37:32+00:00",
+      "last": "2026-08-22T09:51:45+00:00",
+      "in_reference_list": true
+    },
+    "/llms.txt": {
+      "requests": 3,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36 Chrome-Lighthouse",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Chrome-Lighthouse",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; BuiltWith/1.4; rb.gy/xprgqj) Chrome/124.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 2,
+      "first": "2026-08-22T11:26:29+00:00",
+      "last": "2026-08-23T08:12:03+00:00",
+      "in_reference_list": true
+    },
+    "/robots.txt": {
+      "requests": 61,
+      "distinct_uas": 17,
+      "uas_sample": [
+        "<site>LogSplitProbe/20260821",
+        "Mozilla/5.0 (Linux; Android 11; moto g power (2022)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Mobile Safari/537.36 Chrome-Lighthouse",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_1) AppleWebKit/600.2.5 (KHTML, like Gecko) Version/8.0.2 Safari/600.2.5 (Gort)",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.0; +https://openai.com/searchbot",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36; compatible; OAI-SearchBot/1.4; robots.txt; +https://openai.com/searchbot",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Chrome-Lighthouse"
+      ],
+      "status_codes": {
+        "200": 54,
+        "301": 7
+      },
+      "by_class": {
+        "non-classe": 16,
+        "classique": 37,
+        "navigateur-presume": 5,
+        "search-index": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-21T17:54:07+00:00",
+      "last": "2026-08-23T12:06:40+00:00",
+      "in_reference_list": true
+    },
+    "/sitemap.xml": {
+      "requests": 9,
+      "distinct_uas": 8,
+      "uas_sample": [
+        "<site>LogSplitProbe/20260821",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.3",
+        "Mozilla/5.0 (compatible; Google-CloudVertexBot; +https://cloud.google.com/vertex-ai-bot)",
+        "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.4; +https://openai.com/gptbot)"
+      ],
+      "status_codes": {
+        "200": 9
+      },
+      "by_class": {
+        "non-classe": 3,
+        "classique": 3,
+        "navigateur-presume": 2,
+        "training": 1
+      },
+      "days_seen": 3,
+      "first": "2026-08-21T17:54:07+00:00",
+      "last": "2026-08-23T06:34:11+00:00",
+      "in_reference_list": true
+    }
+  },
+  "agentic_paths_never_requested": [
+    "/.well-known/agent-skills",
+    "/.well-known/ai-plugin.json",
+    "/.well-known/api-catalog",
+    "/.well-known/http-message-signatures-directory",
+    "/.well-known/mcp",
+    "/.well-known/webmcp",
+    "/ai.txt",
+    "/llms-full.txt"
+  ],
+  "wellknown_discovered": {
+    "/.well-known/security.txt": 2
+  },
+  "ai_referers": {
+    "visits": {},
+    "landing_pages": {},
+    "landing_pages_withheld": {
+      "paths_withheld": 0,
+      "paths_withheld_by_source": {},
+      "reason": "Les chemins d'atterrissage sont des slugs d'articles et des references produit. Ils se recherchent tels quels, et une seule recherche nomme le site. Ce corpus est anonymise par sa FORME, jamais par son nom : publier ces chemins annulerait cet anonymat. Les comptes sont conserves, les chemins ne sont pas publies. Le nombre de visites par source (ai_referers.visits), la tendance par jour (ai_referers.by_day) et le comptage hors navigateur (ai_referers.same_referer_on_non_browser_ua) sont publies a l'identique."
+    },
+    "by_day": {},
+    "same_referer_on_non_browser_ua": {}
+  },
+  "scanner_signature_paths": {
+    "/wp-admin/install.php": 126,
+    "/wp-login.php": 5,
+    "/.git/config": 5,
+    "/.git/head": 2,
+    "/.env": 2,
+    "/.env.local": 1,
+    "/app/.env": 1,
+    "/.aws/config": 1,
+    "/.aws/credentials": 1,
+    "/.github/workflows/deploy.yml": 1,
+    "/.gitlab-ci.yml": 1,
+    "/.env.prod": 1,
+    "/wp/.env": 1,
+    "/laravel/.env": 1,
+    "/.env.bak": 1,
+    "/.env.development": 1,
+    "/.env.old": 1,
+    "/.env.backup": 1,
+    "/api/.env": 1,
+    "/backend/.env": 1,
+    "/.env.test": 1,
+    "/.env.staging": 1,
+    "/public/.env": 1,
+    "/actuator/heapdump": 1,
+    "/.env.production": 1,
+    "/actuator/env": 1,
+    "/config.json": 1,
+    "/actuator/configprops": 1
+  },
+  "unclassified_user_agents": {
+    "http://<site>/wp-admin/install.php?step=1": 126,
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; SleepBot/1.0; +http://sleepbot.com/) Chrome/131.0.0.0 Safari/537.36": 105,
+    "curl/8.7.1": 36,
+    "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)": 22,
+    "FaviconChecker/1.0 (https://favicon.io)": 17,
+    "Go-http-client/1.1": 15,
+    "Mozilla/5.0 (compatible; xAI-SearchBot/1.0; +https://x.ai)": 11,
+    "Mozilla/5.0 (compatible; DeepSeekBot/1.0; +https://www.deepseek.com/bot)": 11,
+    "dp-discover/1.0 (+https://godigitalpigeon.com/bot)": 8,
+    "Mozilla/5.0 (compatible; Google-CloudVertexBot; +https://cloud.google.com/vertex-ai-bot)": 7,
+    "<site>LogSplitProbe/20260821": 6,
+    "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity": 6,
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ShapBot/0.1.0": 4,
+    "pc": 4,
+    "Go-http-client/2.0": 3,
+    "Mozilla/5.0 (compatible; MJ12bot/v1.4.8; http://mj12bot.com/)": 3,
+    "Mozilla/5.0 (compatible; cl0q-crawler/1.0; +https://cl0q.com/bot)": 3,
+    "WhatsApp/2.23.20.0": 3,
+    "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)": 2,
+    "SEBot-WA": 2,
+    "rss-parser": 2,
+    "CloudShuttle-Scout-HTML/0.3": 2,
+    "SearchExpress": 1,
+    "monitor-telegram-clone-realtime/1.0": 1
+  }
+}

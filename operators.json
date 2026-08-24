@@ -1,0 +1,115 @@
+{
+  "_comment": [
+    "Liste POSITIVE d'agents. Un UA n'est classé que s'il correspond ici.",
+    "Rien n'est classé par ressemblance de chaîne : `match` est un motif ancré sur",
+    "un jeton d'opérateur, jamais un mot isolé.",
+    "`assigned_by` dit QUI a décidé la classe :",
+    "  brief        = la classe est nommée dans le cahier des charges de la mesure",
+    "  operator-doc = la classe vient de la documentation publiée par l'opérateur",
+    "Tout agent dont la finalité publiée est ambiguë reste en `non-classe`.",
+    "`operator` renvoie à une entrée de `verification` : c'est elle, et elle seule,",
+    "qui décide si l'état `usurpation présumée` est prononçable."
+  ],
+  "classes": ["training", "search-index", "user-triggered", "classique", "non-classe"],
+
+  "agents": [
+    {"match": "gptbot",                "label": "GPTBot",              "class": "training",       "operator": "openai",       "assigned_by": "brief"},
+    {"match": "claudebot",             "label": "ClaudeBot",           "class": "training",       "operator": "anthropic",    "assigned_by": "brief"},
+    {"match": "ccbot",                 "label": "CCBot",               "class": "training",       "operator": "commoncrawl",  "assigned_by": "brief"},
+    {"match": "meta-externalagent",    "label": "Meta-ExternalAgent",  "class": "training",       "operator": "meta",         "assigned_by": "brief"},
+    {"match": "amazonbot",             "label": "Amazonbot",           "class": "training",       "operator": "amazon",       "assigned_by": "brief"},
+    {"match": "bytespider",            "label": "Bytespider",          "class": "training",       "operator": "bytedance",    "assigned_by": "brief"},
+    {"match": "applebot-extended",     "label": "Applebot-Extended",   "class": "training",       "operator": "apple",        "assigned_by": "operator-doc"},
+
+    {"match": "oai-searchbot",         "label": "OAI-SearchBot",       "class": "search-index",   "operator": "openai",       "assigned_by": "brief"},
+    {"match": "claude-searchbot",      "label": "Claude-SearchBot",    "class": "search-index",   "operator": "anthropic",    "assigned_by": "brief"},
+    {"match": "perplexitybot",         "label": "PerplexityBot",       "class": "search-index",   "operator": "perplexity",   "assigned_by": "brief"},
+    {"match": "applebot",              "label": "Applebot",            "class": "search-index",   "operator": "apple",        "assigned_by": "brief"},
+
+    {"match": "chatgpt-user",          "label": "ChatGPT-User",        "class": "user-triggered", "operator": "openai",       "assigned_by": "brief"},
+    {"match": "claude-user",           "label": "Claude-User",         "class": "user-triggered", "operator": "anthropic",    "assigned_by": "brief"},
+    {"match": "perplexity-user",       "label": "Perplexity-User",     "class": "user-triggered", "operator": "perplexity",   "assigned_by": "brief"},
+    {"match": "meta-externalfetcher",  "label": "Meta-ExternalFetcher","class": "user-triggered", "operator": "meta",         "assigned_by": "brief"},
+    {"match": "google-inspectiontool", "label": "Google-InspectionTool","class": "user-triggered","operator": "google",       "assigned_by": "operator-doc"},
+    {"match": "duckassistbot",         "label": "DuckAssistBot",       "class": "user-triggered", "operator": "duckduckgo",   "assigned_by": "operator-doc"},
+    {"match": "mistralai-user",        "label": "MistralAI-User",      "class": "user-triggered", "operator": "mistral",      "assigned_by": "operator-doc"},
+
+    {"match": "googlebot-image",       "label": "Googlebot-Image",     "class": "classique",      "operator": "google",       "assigned_by": "brief"},
+    {"match": "googlebot-news",        "label": "Googlebot-News",      "class": "classique",      "operator": "google",       "assigned_by": "brief"},
+    {"match": "googlebot-video",       "label": "Googlebot-Video",     "class": "classique",      "operator": "google",       "assigned_by": "brief"},
+    {"match": "googlebot",             "label": "Googlebot",           "class": "classique",      "operator": "google",       "assigned_by": "brief"},
+    {"match": "bingbot",               "label": "Bingbot",             "class": "classique",      "operator": "bing",         "assigned_by": "brief"},
+    {"match": "msnbot",                "label": "msnbot",              "class": "classique",      "operator": "bing",         "assigned_by": "operator-doc"},
+    {"match": "duckduckbot",           "label": "DuckDuckBot",         "class": "classique",      "operator": "duckduckgo",   "assigned_by": "operator-doc"},
+    {"match": "yandexbot",             "label": "YandexBot",           "class": "classique",      "operator": "yandex",       "assigned_by": "operator-doc"},
+    {"match": "baiduspider",           "label": "Baiduspider",         "class": "classique",      "operator": "baidu",        "assigned_by": "operator-doc"},
+
+    {"match": "googleother",           "label": "GoogleOther",         "class": "non-classe",     "operator": "google",       "assigned_by": "operator-doc", "note": "Google documente un crawler generique partage entre equipes produit : finalite non determinable."},
+    {"match": "adsbot-google",         "label": "AdsBot-Google",       "class": "non-classe",     "operator": "google",       "assigned_by": "operator-doc", "note": "Verification de pages de destination publicitaires : hors des quatre classes."},
+    {"match": "storebot-google",       "label": "Storebot-Google",     "class": "non-classe",     "operator": "google",       "assigned_by": "operator-doc"},
+    {"match": "ahrefsbot",             "label": "AhrefsBot",           "class": "non-classe",     "operator": null,           "assigned_by": "operator-doc", "note": "Outil SEO tiers."},
+    {"match": "semrushbot",            "label": "SemrushBot",          "class": "non-classe",     "operator": null,           "assigned_by": "operator-doc", "note": "Outil SEO tiers."}
+  ],
+
+  "verification": {
+    "openai":      {"means": "ranges", "range_files": ["openai-gptbot", "openai-searchbot", "openai-chatgpt-user"]},
+    "anthropic":   {"means": "ranges", "range_files": ["anthropic-bots"]},
+    "perplexity":  {"means": "ranges", "range_files": ["perplexity-bot", "perplexity-user"]},
+    "duckduckgo":  {"means": "ranges", "range_files": ["duckduckgo-bot"]},
+    "google":      {"means": "both",   "range_files": ["google-googlebot", "google-special-crawlers", "google-user-triggered", "google-user-triggered-google"],
+                    "rdns_suffixes": [".googlebot.com", ".google.com", ".googleusercontent.com"]},
+    "bing":        {"means": "both",   "range_files": ["bing-bingbot"], "rdns_suffixes": [".search.msn.com"]},
+    "apple":       {"means": "both",   "range_files": ["apple-applebot"], "rdns_suffixes": [".applebot.apple.com"]},
+    "amazon":      {"means": "rdns",   "rdns_suffixes": [".crawl.amazonbot.amazon"]},
+    "yandex":      {"means": "rdns",   "rdns_suffixes": [".yandex.ru", ".yandex.net", ".yandex.com"]},
+    "baidu":       {"means": "rdns",   "rdns_suffixes": [".baidu.com", ".baidu.jp"]},
+    "meta":        {"means": "none",   "note": "Aucun referentiel d'adresses ni suffixe rDNS publie n'a ete localise le 2026-08-23. Meta documente un numero de systeme autonome, que ce script ne sait pas lire."},
+    "commoncrawl": {"means": "none",   "note": "Common Crawl ne publie aucun moyen de verification."},
+    "bytedance":   {"means": "none",   "note": "ByteDance ne publie aucun moyen de verification."},
+    "mistral":     {"means": "none",   "note": "Aucun referentiel localise le 2026-08-23."}
+  },
+
+  "range_sources": {
+    "openai-gptbot":            "https://openai.com/gptbot.json",
+    "openai-searchbot":         "https://openai.com/searchbot.json",
+    "openai-chatgpt-user":      "https://openai.com/chatgpt-user.json",
+    "anthropic-bots":           "https://claude.com/crawling/bots.json",
+    "perplexity-bot":           "https://www.perplexity.ai/perplexitybot.json",
+    "perplexity-user":          "https://www.perplexity.ai/perplexity-user.json",
+    "duckduckgo-bot":           "https://duckduckgo.com/duckduckbot.json",
+    "google-googlebot":         "https://developers.google.com/search/apis/ipranges/googlebot.json",
+    "google-special-crawlers":  "https://developers.google.com/search/apis/ipranges/special-crawlers.json",
+    "google-user-triggered":    "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers.json",
+    "google-user-triggered-google": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers-google.json",
+    "bing-bingbot":             "https://www.bing.com/toolbox/bingbot.json",
+    "apple-applebot":           "https://search.developer.apple.com/applebot.json"
+  },
+
+  "ai_referers": {
+    "chatgpt.com": "ChatGPT", "chat.openai.com": "ChatGPT",
+    "perplexity.ai": "Perplexity", "www.perplexity.ai": "Perplexity",
+    "gemini.google.com": "Gemini",
+    "copilot.microsoft.com": "Copilot",
+    "claude.ai": "Claude"
+  },
+
+  "agentic_paths": [
+    "/llms.txt", "/llms-full.txt", "/ai.txt",
+    "/.well-known/http-message-signatures-directory",
+    "/.well-known/webmcp", "/.well-known/mcp", "/.well-known/agent-skills",
+    "/.well-known/api-catalog", "/.well-known/security.txt", "/.well-known/ai-plugin.json",
+    "/robots.txt", "/sitemap.xml"
+  ],
+
+  "scanner_signatures": [
+    "/.git/", "/.git", "/.env", "/.svn/", "/wp-admin", "/wp-login.php", "/wp-content",
+    "/phpmyadmin", "/.aws/", "/.ssh/", "/config.json", "/.gitlab-ci.yml", "/.github/",
+    "/vendor/phpunit", "/actuator", "/server-status", "/.DS_Store", "/backup.sql", "/.vscode/"
+  ],
+
+  "generic_clients": [
+    "python-requests", "python-urllib", "curl/", "wget", "go-http-client", "java/",
+    "okhttp", "axios", "node-fetch", "scrapy", "libwww-perl", "guzzlehttp", "httpx",
+    "postmanruntime", "apache-httpclient", "aiohttp", "got ", "undici"
+  ]
+}

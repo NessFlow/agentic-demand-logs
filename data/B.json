@@ -1,0 +1,2889 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-23T13:42:09+00:00",
+  "corpus": {
+    "id": "B",
+    "description": "Média national généraliste, haute fréquence de publication, fort volume",
+    "pays": "TN",
+    "secteur": "Média radio et actualité nationale, publication en arabe et français",
+    "stack": "PHP sur nginx 1.18 (Ubuntu), Varnish 6.6 en frontal, CMS maison",
+    "cdn": "unknown",
+    "pages_indexables_ordre": "62 URL au sitemap déclaré (sections seules, hors articles)",
+    "distinct_2xx_paths_classic_crawlers": 408075,
+    "distinct_2xx_paths_capped": 0,
+    "distinct_2xx_paths_cap": 2000000,
+    "log_format": "nginx combined, +0100",
+    "source_count": 8,
+    "source_label": "journal courant plus 7 rotations quotidiennes, dont 6 compressées"
+  },
+  "window": {
+    "requested_from": null,
+    "requested_to": null,
+    "observed_first": "2026-08-09T23:00:40+00:00",
+    "observed_last": "2026-08-17T09:10:59+00:00",
+    "observed_days": 7.4238,
+    "calendar_days_with_traffic": 9
+  },
+  "parsing": {
+    "lines_read": 36476875,
+    "lines_unparsed": 0,
+    "lines_out_of_window": 0,
+    "requests": 36476875,
+    "unclassified_ua_dropped_requests": 0,
+    "requests_without_user_agent": 2976301,
+    "requests_from_observer_tooling": 46693,
+    "unparsed_share": 0.0,
+    "unparsed_samples": [],
+    "unclassified_ua_cap": 150000,
+    "unclassified_ua_kept_distinct": 59037,
+    "unclassified_ua_dropped_distinct": 0
+  },
+  "verification_setup": {
+    "rdns_enabled": true,
+    "rdns_cap": 25000,
+    "rdns_addresses_capped": 0,
+    "rdns_addresses_resolved": 14587,
+    "missing_range_files": [],
+    "range_manifest": {
+      "anthropic-bots": {
+        "creation_time_declared": "2026-08-18T23:56:36Z",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 26,
+        "sha256": "8b2b107cbf0a92b3e2efecbb549a7a7d61b262fa18994af5f432c2d282c3ff94",
+        "url": "https://claude.com/crawling/bots.json"
+      },
+      "apple-applebot": {
+        "creation_time_declared": "2026-07-31T10:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:33+00:00",
+        "http_status": 200,
+        "prefix_count": 33,
+        "sha256": "b845bdfb29aae14da031eab82d7f366dd295f8ea4bc4ef5fe3ce850c94b779b8",
+        "url": "https://search.developer.apple.com/applebot.json"
+      },
+      "bing-bingbot": {
+        "creation_time_declared": "2024-01-03T10:00:00.121331",
+        "fetched_at": "2026-08-23T12:31:32+00:00",
+        "http_status": 200,
+        "prefix_count": 28,
+        "sha256": "a2d1cf229544205a24c61fb7c459408b1afe18f9fd5b172fe181f0eb73c1594d",
+        "url": "https://www.bing.com/toolbox/bingbot.json"
+      },
+      "duckduckgo-bot": {
+        "creation_time_declared": "2026-07-03T15:15:37.000000",
+        "fetched_at": "2026-08-23T12:31:28+00:00",
+        "http_status": 200,
+        "prefix_count": 481,
+        "sha256": "48937109ec4302510dc989139e54c7e100f6f30e59ccf8905cb6c2f3370e91f4",
+        "url": "https://duckduckgo.com/duckduckbot.json"
+      },
+      "google-googlebot": {
+        "creation_time_declared": "2026-08-21T14:45:42.000000",
+        "fetched_at": "2026-08-23T12:31:29+00:00",
+        "http_status": 200,
+        "prefix_count": 315,
+        "sha256": "4bd1b0dc8cadea554961e7b6013715ccad764eb330392818ca50d972536b4422",
+        "url": "https://developers.google.com/search/apis/ipranges/googlebot.json"
+      },
+      "google-special-crawlers": {
+        "creation_time_declared": "2026-08-21T14:46:19.000000",
+        "fetched_at": "2026-08-23T12:31:30+00:00",
+        "http_status": 200,
+        "prefix_count": 270,
+        "sha256": "8f0c91c7b414dfd2f01e1645441901f791c16cadd1a64215b62cbc728f611259",
+        "url": "https://developers.google.com/search/apis/ipranges/special-crawlers.json"
+      },
+      "google-user-triggered": {
+        "creation_time_declared": "2026-08-21T14:45:40.000000",
+        "fetched_at": "2026-08-23T12:31:31+00:00",
+        "http_status": 200,
+        "prefix_count": 1056,
+        "sha256": "d1909e3eeca1d80d5192b5856f70eed19ce597ed79fde3bc24aac61721bba734",
+        "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers.json"
+      },
+      "google-user-triggered-google": {
+        "creation_time_declared": "2026-08-21T14:45:49.000000",
+        "fetched_at": "2026-08-23T12:31:32+00:00",
+        "http_status": 200,
+        "prefix_count": 494,
+        "sha256": "929b9086ee9a29e83ff2a07e684410b6123e7551454b7f5034c4581b1d93c822",
+        "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers-google.json"
+      },
+      "openai-chatgpt-user": {
+        "creation_time_declared": "2026-08-14T20:03:38.055838",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 204,
+        "sha256": "812f11df46d6fcac5779082dba32f7e2d571673f72b3e63b10ef706a25420996",
+        "url": "https://openai.com/chatgpt-user.json"
+      },
+      "openai-gptbot": {
+        "creation_time_declared": "2025-10-30T11:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 21,
+        "sha256": "be778b84e1b5436be6ab9d6139ba2b3d6a98c1f581e038ec386e3a7d44cbfe50",
+        "url": "https://openai.com/gptbot.json"
+      },
+      "openai-searchbot": {
+        "creation_time_declared": "2026-01-02T11:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 35,
+        "sha256": "e757b3ed5b84ac71976c02f17d9a77385e7acaf5b50e17c7b60f7e5a9876f102",
+        "url": "https://openai.com/searchbot.json"
+      },
+      "perplexity-bot": {
+        "creation_time_declared": "2025-02-07T16:56:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 8,
+        "sha256": "2688b50802b42611b412f8ac3bc614248d0eab00d74f4ceda41cb78526bde6b2",
+        "url": "https://www.perplexity.ai/perplexitybot.json"
+      },
+      "perplexity-user": {
+        "creation_time_declared": "2025-10-17T10:17:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 4,
+        "sha256": "23e55350c44ac51a8a6e7ed786d861db8bc62886fd1cfc228dfa467127223e48",
+        "url": "https://www.perplexity.ai/perplexity-user.json"
+      }
+    }
+  },
+  "classes": {
+    "requests": {
+      "non-classe": 17841078,
+      "classique": 2406947,
+      "search-index": 252803,
+      "user-triggered": 57224,
+      "navigateur-presume": 15168258,
+      "training": 750565
+    },
+    "status_families": {
+      "non-classe": {
+        "2": 17612125,
+        "4": 72287,
+        "1": 23595,
+        "3": 103823,
+        "5": 29015,
+        "0": 233
+      },
+      "classique": {
+        "2": 1920877,
+        "3": 411351,
+        "4": 21738,
+        "1": 52696,
+        "5": 285
+      },
+      "search-index": {
+        "2": 250231,
+        "4": 729,
+        "3": 1795,
+        "5": 43,
+        "1": 5
+      },
+      "user-triggered": {
+        "2": 53921,
+        "3": 2527,
+        "4": 473,
+        "5": 303
+      },
+      "navigateur-presume": {
+        "2": 11070113,
+        "3": 3939679,
+        "4": 98140,
+        "1": 41038,
+        "5": 19288
+      },
+      "training": {
+        "2": 720023,
+        "3": 16432,
+        "4": 4705,
+        "1": 9244,
+        "5": 161
+      }
+    }
+  },
+  "agents": {
+    "AdsBot-Google": {
+      "class": "non-classe",
+      "operator": "google",
+      "requests": 808,
+      "distinct_ips": 7,
+      "status_families": {
+        "3": 253,
+        "2": 555
+      },
+      "identity_requests": {
+        "verifie": 808
+      },
+      "identity_addresses": {
+        "verifie": 7
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "AhrefsBot": {
+      "class": "non-classe",
+      "operator": null,
+      "requests": 436521,
+      "distinct_ips": 1298,
+      "status_families": {
+        "2": 432970,
+        "1": 2040,
+        "3": 1174,
+        "4": 337
+      },
+      "identity_requests": {
+        "non-verifiable": 436521
+      },
+      "identity_addresses": {
+        "non-verifiable": 1298
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 38,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Amazonbot": {
+      "class": "training",
+      "operator": "amazon",
+      "requests": 378071,
+      "distinct_ips": 449,
+      "status_families": {
+        "2": 367680,
+        "3": 7997,
+        "4": 2288,
+        "5": 106
+      },
+      "identity_requests": {
+        "verifie": 307423,
+        "usurpation-presumee": 70648
+      },
+      "identity_addresses": {
+        "verifie": 432,
+        "usurpation-presumee": 17
+      },
+      "requests_on_scanner_signature_paths": 1591,
+      "distinct_address_blocks": 446,
+      "busiest_address_share_of_spoofed": {
+        "requests": 70648,
+        "addresses": 17,
+        "busiest_share": 0.3723
+      }
+    },
+    "Applebot": {
+      "class": "search-index",
+      "operator": "apple",
+      "requests": 233494,
+      "distinct_ips": 2155,
+      "status_families": {
+        "2": 232997,
+        "4": 157,
+        "3": 332,
+        "1": 5,
+        "5": 3
+      },
+      "identity_requests": {
+        "verifie": 215093,
+        "usurpation-presumee": 18401
+      },
+      "identity_addresses": {
+        "verifie": 2103,
+        "usurpation-presumee": 52
+      },
+      "requests_on_scanner_signature_paths": 8,
+      "distinct_address_blocks": 20,
+      "busiest_address_share_of_spoofed": {
+        "requests": 18401,
+        "addresses": 52,
+        "busiest_share": 0.9902
+      }
+    },
+    "Baiduspider": {
+      "class": "classique",
+      "operator": "baidu",
+      "requests": 291886,
+      "distinct_ips": 825,
+      "status_families": {
+        "2": 251329,
+        "3": 17080,
+        "4": 21094,
+        "1": 2161,
+        "5": 222
+      },
+      "identity_requests": {
+        "verifie": 290581,
+        "usurpation-presumee": 1305
+      },
+      "identity_addresses": {
+        "verifie": 463,
+        "usurpation-presumee": 362
+      },
+      "requests_on_scanner_signature_paths": 5,
+      "distinct_address_blocks": 33,
+      "busiest_address_share_of_spoofed": {
+        "requests": 1305,
+        "addresses": 362,
+        "busiest_share": 0.0567
+      }
+    },
+    "Bingbot": {
+      "class": "classique",
+      "operator": "bing",
+      "requests": 666819,
+      "distinct_ips": 1266,
+      "status_families": {
+        "2": 497784,
+        "3": 118302,
+        "1": 50535,
+        "4": 172,
+        "5": 26
+      },
+      "identity_requests": {
+        "verifie": 639850,
+        "usurpation-presumee": 26969
+      },
+      "identity_addresses": {
+        "verifie": 1202,
+        "usurpation-presumee": 64
+      },
+      "requests_on_scanner_signature_paths": 9,
+      "distinct_address_blocks": 71,
+      "busiest_address_share_of_spoofed": {
+        "requests": 26969,
+        "addresses": 64,
+        "busiest_share": 0.0331
+      }
+    },
+    "Bytespider": {
+      "class": "training",
+      "operator": "bytedance",
+      "requests": 15044,
+      "distinct_ips": 623,
+      "status_families": {
+        "3": 773,
+        "2": 14026,
+        "4": 237,
+        "5": 8
+      },
+      "identity_requests": {
+        "non-verifiable": 15044
+      },
+      "identity_addresses": {
+        "non-verifiable": 623
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 55,
+      "busiest_address_share_of_spoofed": null
+    },
+    "CCBot": {
+      "class": "training",
+      "operator": "commoncrawl",
+      "requests": 1657,
+      "distinct_ips": 14,
+      "status_families": {
+        "2": 1619,
+        "3": 25,
+        "4": 12,
+        "5": 1
+      },
+      "identity_requests": {
+        "non-verifiable": 1657
+      },
+      "identity_addresses": {
+        "non-verifiable": 14
+      },
+      "requests_on_scanner_signature_paths": 7,
+      "distinct_address_blocks": 10,
+      "busiest_address_share_of_spoofed": null
+    },
+    "ChatGPT-User": {
+      "class": "user-triggered",
+      "operator": "openai",
+      "requests": 56840,
+      "distinct_ips": 1627,
+      "status_families": {
+        "2": 53784,
+        "3": 2512,
+        "4": 465,
+        "5": 79
+      },
+      "identity_requests": {
+        "verifie": 53788,
+        "usurpation-presumee": 3052
+      },
+      "identity_addresses": {
+        "verifie": 1382,
+        "usurpation-presumee": 245
+      },
+      "requests_on_scanner_signature_paths": 725,
+      "distinct_address_blocks": 116,
+      "busiest_address_share_of_spoofed": {
+        "requests": 3052,
+        "addresses": 245,
+        "busiest_share": 0.1501
+      }
+    },
+    "Claude-User": {
+      "class": "user-triggered",
+      "operator": "anthropic",
+      "requests": 254,
+      "distinct_ips": 11,
+      "status_families": {
+        "2": 19,
+        "3": 10,
+        "5": 224,
+        "4": 1
+      },
+      "identity_requests": {
+        "usurpation-presumee": 237,
+        "verifie": 17
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 10,
+        "verifie": 1
+      },
+      "requests_on_scanner_signature_paths": 63,
+      "distinct_address_blocks": 11,
+      "busiest_address_share_of_spoofed": {
+        "requests": 237,
+        "addresses": 10,
+        "busiest_share": 0.9451
+      }
+    },
+    "ClaudeBot": {
+      "class": "training",
+      "operator": "anthropic",
+      "requests": 193098,
+      "distinct_ips": 120,
+      "status_families": {
+        "2": 190312,
+        "4": 1383,
+        "3": 1378,
+        "5": 25
+      },
+      "identity_requests": {
+        "verifie": 192191,
+        "usurpation-presumee": 907
+      },
+      "identity_addresses": {
+        "verifie": 108,
+        "usurpation-presumee": 12
+      },
+      "requests_on_scanner_signature_paths": 251,
+      "distinct_address_blocks": 14,
+      "busiest_address_share_of_spoofed": {
+        "requests": 907,
+        "addresses": 12,
+        "busiest_share": 0.323
+      }
+    },
+    "DuckAssistBot": {
+      "class": "user-triggered",
+      "operator": "duckduckgo",
+      "requests": 120,
+      "distinct_ips": 14,
+      "status_families": {
+        "2": 112,
+        "4": 7,
+        "3": 1
+      },
+      "identity_requests": {
+        "verifie": 118,
+        "usurpation-presumee": 2
+      },
+      "identity_addresses": {
+        "verifie": 13,
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 14,
+      "busiest_address_share_of_spoofed": {
+        "requests": 2,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "DuckDuckBot": {
+      "class": "classique",
+      "operator": "duckduckgo",
+      "requests": 313,
+      "distinct_ips": 21,
+      "status_families": {
+        "2": 236,
+        "3": 74,
+        "4": 3
+      },
+      "identity_requests": {
+        "verifie": 215,
+        "usurpation-presumee": 98
+      },
+      "identity_addresses": {
+        "verifie": 18,
+        "usurpation-presumee": 3
+      },
+      "requests_on_scanner_signature_paths": 7,
+      "distinct_address_blocks": 18,
+      "busiest_address_share_of_spoofed": {
+        "requests": 98,
+        "addresses": 3,
+        "busiest_share": 0.7653
+      }
+    },
+    "GPTBot": {
+      "class": "training",
+      "operator": "openai",
+      "requests": 29500,
+      "distinct_ips": 31,
+      "status_families": {
+        "2": 27781,
+        "3": 1544,
+        "5": 17,
+        "4": 158
+      },
+      "identity_requests": {
+        "verifie": 26874,
+        "usurpation-presumee": 2626
+      },
+      "identity_addresses": {
+        "verifie": 14,
+        "usurpation-presumee": 17
+      },
+      "requests_on_scanner_signature_paths": 256,
+      "distinct_address_blocks": 19,
+      "busiest_address_share_of_spoofed": {
+        "requests": 2626,
+        "addresses": 17,
+        "busiest_share": 0.7224
+      }
+    },
+    "Google-InspectionTool": {
+      "class": "user-triggered",
+      "operator": "google",
+      "requests": 4,
+      "distinct_ips": 2,
+      "status_families": {
+        "3": 1,
+        "2": 3
+      },
+      "identity_requests": {
+        "usurpation-presumee": 4
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 2
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 2,
+      "busiest_address_share_of_spoofed": {
+        "requests": 4,
+        "addresses": 2,
+        "busiest_share": 0.75
+      }
+    },
+    "GoogleOther": {
+      "class": "non-classe",
+      "operator": "google",
+      "requests": 6982,
+      "distinct_ips": 23,
+      "status_families": {
+        "2": 6290,
+        "3": 680,
+        "4": 10,
+        "5": 2
+      },
+      "identity_requests": {
+        "verifie": 6864,
+        "usurpation-presumee": 118
+      },
+      "identity_addresses": {
+        "verifie": 20,
+        "usurpation-presumee": 3
+      },
+      "requests_on_scanner_signature_paths": 11,
+      "distinct_address_blocks": 10,
+      "busiest_address_share_of_spoofed": {
+        "requests": 118,
+        "addresses": 3,
+        "busiest_share": 0.8898
+      }
+    },
+    "Googlebot": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 1178321,
+      "distinct_ips": 5005,
+      "status_families": {
+        "3": 151260,
+        "2": 1026776,
+        "4": 254,
+        "5": 31
+      },
+      "identity_requests": {
+        "verifie": 1160449,
+        "usurpation-presumee": 17872
+      },
+      "identity_addresses": {
+        "verifie": 168,
+        "usurpation-presumee": 4837
+      },
+      "requests_on_scanner_signature_paths": 13,
+      "distinct_address_blocks": 3166,
+      "busiest_address_share_of_spoofed": {
+        "requests": 17872,
+        "addresses": 4837,
+        "busiest_share": 0.0336
+      }
+    },
+    "Googlebot-Image": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 253343,
+      "distinct_ips": 65,
+      "status_families": {
+        "2": 128831,
+        "3": 124506,
+        "5": 5,
+        "4": 1
+      },
+      "identity_requests": {
+        "verifie": 253342,
+        "usurpation-presumee": 1
+      },
+      "identity_addresses": {
+        "verifie": 64,
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 10,
+      "busiest_address_share_of_spoofed": {
+        "requests": 1,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "Googlebot-News": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 181,
+      "distinct_ips": 25,
+      "status_families": {
+        "2": 181
+      },
+      "identity_requests": {
+        "verifie": 181
+      },
+      "identity_addresses": {
+        "verifie": 25
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 24,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Googlebot-Video": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 556,
+      "distinct_ips": 6,
+      "status_families": {
+        "2": 551,
+        "3": 5
+      },
+      "identity_requests": {
+        "usurpation-presumee": 276,
+        "verifie": 280
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 2,
+        "verifie": 4
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 3,
+      "busiest_address_share_of_spoofed": {
+        "requests": 276,
+        "addresses": 2,
+        "busiest_share": 0.9964
+      }
+    },
+    "Meta-ExternalAgent": {
+      "class": "training",
+      "operator": "meta",
+      "requests": 133195,
+      "distinct_ips": 153,
+      "status_families": {
+        "2": 118605,
+        "3": 4715,
+        "1": 9244,
+        "4": 627,
+        "5": 4
+      },
+      "identity_requests": {
+        "non-verifiable": 133195
+      },
+      "identity_addresses": {
+        "non-verifiable": 153
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 6,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Meta-ExternalFetcher": {
+      "class": "user-triggered",
+      "operator": "meta",
+      "requests": 2,
+      "distinct_ips": 1,
+      "status_families": {
+        "3": 1,
+        "2": 1
+      },
+      "identity_requests": {
+        "non-verifiable": 2
+      },
+      "identity_addresses": {
+        "non-verifiable": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "MistralAI-User": {
+      "class": "user-triggered",
+      "operator": "mistral",
+      "requests": 2,
+      "distinct_ips": 1,
+      "status_families": {
+        "3": 1,
+        "2": 1
+      },
+      "identity_requests": {
+        "non-verifiable": 2
+      },
+      "identity_addresses": {
+        "non-verifiable": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "OAI-SearchBot": {
+      "class": "search-index",
+      "operator": "openai",
+      "requests": 16784,
+      "distinct_ips": 218,
+      "status_families": {
+        "2": 15504,
+        "4": 416,
+        "3": 845,
+        "5": 19
+      },
+      "identity_requests": {
+        "verifie": 15990,
+        "usurpation-presumee": 794
+      },
+      "identity_addresses": {
+        "verifie": 202,
+        "usurpation-presumee": 16
+      },
+      "requests_on_scanner_signature_paths": 230,
+      "distinct_address_blocks": 25,
+      "busiest_address_share_of_spoofed": {
+        "requests": 794,
+        "addresses": 16,
+        "busiest_share": 0.2053
+      }
+    },
+    "Perplexity-User": {
+      "class": "user-triggered",
+      "operator": "perplexity",
+      "requests": 2,
+      "distinct_ips": 1,
+      "status_families": {
+        "3": 1,
+        "2": 1
+      },
+      "identity_requests": {
+        "usurpation-presumee": 2
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": {
+        "requests": 2,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "PerplexityBot": {
+      "class": "search-index",
+      "operator": "perplexity",
+      "requests": 2525,
+      "distinct_ips": 26,
+      "status_families": {
+        "2": 1730,
+        "3": 618,
+        "5": 21,
+        "4": 156
+      },
+      "identity_requests": {
+        "verifie": 1675,
+        "usurpation-presumee": 850
+      },
+      "identity_addresses": {
+        "verifie": 11,
+        "usurpation-presumee": 15
+      },
+      "requests_on_scanner_signature_paths": 234,
+      "distinct_address_blocks": 19,
+      "busiest_address_share_of_spoofed": {
+        "requests": 850,
+        "addresses": 15,
+        "busiest_share": 0.1753
+      }
+    },
+    "SemrushBot": {
+      "class": "non-classe",
+      "operator": null,
+      "requests": 143712,
+      "distinct_ips": 59,
+      "status_families": {
+        "2": 142589,
+        "4": 460,
+        "3": 662,
+        "5": 1
+      },
+      "identity_requests": {
+        "non-verifiable": 143712
+      },
+      "identity_addresses": {
+        "non-verifiable": 59
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 13,
+      "busiest_address_share_of_spoofed": null
+    },
+    "YandexBot": {
+      "class": "classique",
+      "operator": "yandex",
+      "requests": 15528,
+      "distinct_ips": 541,
+      "status_families": {
+        "2": 15189,
+        "4": 214,
+        "3": 124,
+        "5": 1
+      },
+      "identity_requests": {
+        "verifie": 15353,
+        "usurpation-presumee": 175
+      },
+      "identity_addresses": {
+        "verifie": 533,
+        "usurpation-presumee": 8
+      },
+      "requests_on_scanner_signature_paths": 13,
+      "distinct_address_blocks": 18,
+      "busiest_address_share_of_spoofed": {
+        "requests": 175,
+        "addresses": 8,
+        "busiest_share": 0.6171
+      }
+    }
+  },
+  "identity_cycling": {
+    "addresses_claiming_two_or_more_operators": 40,
+    "addresses_with_any_claim": 14340,
+    "combinations": {
+      "Applebot + Meta-ExternalAgent": 21,
+      "Amazonbot + ChatGPT-User + ClaudeBot + GPTBot + OAI-SearchBot + PerplexityBot": 7,
+      "Amazonbot + Applebot + Baiduspider + Bingbot + CCBot + ChatGPT-User + DuckDuckBot + GPTBot + GoogleOther + OAI-SearchBot + PerplexityBot + YandexBot": 3,
+      "Baiduspider + Bingbot + CCBot + ChatGPT-User + ClaudeBot + GPTBot + Googlebot + OAI-SearchBot + PerplexityBot + YandexBot": 2,
+      "AhrefsBot + Amazonbot + Applebot + Baiduspider + Bingbot + Bytespider + ChatGPT-User + ClaudeBot + GPTBot + Googlebot + Googlebot-Image + Googlebot-Video + Meta-ExternalAgent + OAI-SearchBot + PerplexityBot + YandexBot": 1,
+      "Amazonbot + Bytespider + CCBot + ClaudeBot + GPTBot": 1,
+      "Baiduspider + Bingbot + ChatGPT-User + ClaudeBot + GPTBot + Googlebot + OAI-SearchBot + PerplexityBot + YandexBot": 1,
+      "Bingbot + OAI-SearchBot + YandexBot": 1,
+      "Bingbot + Meta-ExternalAgent": 1,
+      "Amazonbot + GPTBot": 1,
+      "Amazonbot + CCBot + ChatGPT-User + DuckAssistBot + GPTBot + Meta-ExternalAgent + Meta-ExternalFetcher + MistralAI-User + OAI-SearchBot + Perplexity-User + PerplexityBot": 1
+    }
+  },
+  "agentic_paths": {
+    "/.well-known/": {
+      "requests": 39,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 9,
+        "403": 30
+      },
+      "by_class": {
+        "non-classe": 32,
+        "navigateur-presume": 7
+      },
+      "days_seen": 7,
+      "first": "2026-08-10T03:25:06+00:00",
+      "last": "2026-08-16T19:42:01+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/*": {
+      "requests": 5,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 Edg/126.0.0.0"
+      ],
+      "status_codes": {
+        "301": 1,
+        "404": 4
+      },
+      "by_class": {
+        "navigateur-presume": 5
+      },
+      "days_seen": 2,
+      "first": "2026-08-13T07:54:20+00:00",
+      "last": "2026-08-17T00:47:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/about.php": {
+      "requests": 25,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 8,
+        "404": 17
+      },
+      "by_class": {
+        "navigateur-presume": 3,
+        "non-classe": 22
+      },
+      "days_seen": 4,
+      "first": "2026-08-11T19:46:22+00:00",
+      "last": "2026-08-17T01:49:27+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/": {
+      "requests": 8,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 4,
+        "403": 4
+      },
+      "by_class": {
+        "navigateur-presume": 8
+      },
+      "days_seen": 5,
+      "first": "2026-08-11T19:46:22+00:00",
+      "last": "2026-08-17T00:47:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/*": {
+      "requests": 5,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 14.5; rv:127.0) Gecko/20100101 Firefox/127.0",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 Edg/126.0.0.0"
+      ],
+      "status_codes": {
+        "301": 1,
+        "404": 4
+      },
+      "by_class": {
+        "navigateur-presume": 5
+      },
+      "days_seen": 2,
+      "first": "2026-08-13T07:54:20+00:00",
+      "last": "2026-08-17T00:47:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/about.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:13+00:00",
+      "last": "2026-08-11T21:25:14+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/admin.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:22+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/content.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:23+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/disagrsxr.php": {
+      "requests": 12,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 4,
+        "404": 8
+      },
+      "by_class": {
+        "navigateur-presume": 3,
+        "non-classe": 9
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:23+00:00",
+      "last": "2026-08-16T20:00:45+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/file": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:23+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/file.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-10T13:21:02+00:00",
+      "last": "2026-08-15T15:39:19+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/index.php": {
+      "requests": 32,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 8,
+        "302": 1,
+        "404": 23
+      },
+      "by_class": {
+        "non-classe": 26,
+        "navigateur-presume": 6
+      },
+      "days_seen": 6,
+      "first": "2026-08-10T03:25:05+00:00",
+      "last": "2026-08-16T19:41:51+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/inputs.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:13+00:00",
+      "last": "2026-08-11T21:25:14+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xmrlpc.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:15+00:00",
+      "last": "2026-08-11T21:25:15+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/zmfm.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:22+00:00",
+      "last": "2026-08-11T21:25:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acp.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/adagents.json": {
+      "requests": 4,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/113.0.0.0 Safari/537.3"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "navigateur-presume": 4
+      },
+      "days_seen": 2,
+      "first": "2026-08-10T02:56:05+00:00",
+      "last": "2026-08-17T03:12:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agent-card.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agent-skills/index.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agent.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agents.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ai-catalog.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ai-plugin.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-16T15:23:12+00:00",
+      "last": "2026-08-16T15:23:12+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/ai.txt": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "BotWitness/1.0 (+https://bot-witness.com/bot; contact: hello@bot-witness.com)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-15T10:59:58+00:00",
+      "last": "2026-08-15T10:59:58+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/api-catalog": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/apple-app-site-association": {
+      "requests": 47,
+      "distinct_uas": 5,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
+        "python-httpx/0.28.1"
+      ],
+      "status_codes": {
+        "404": 46,
+        "502": 1
+      },
+      "by_class": {
+        "non-classe": 24,
+        "navigateur-presume": 23
+      },
+      "days_seen": 6,
+      "first": "2026-08-10T08:48:02+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/assetlinks.json": {
+      "requests": 47,
+      "distinct_uas": 5,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
+        "python-httpx/0.28.1"
+      ],
+      "status_codes": {
+        "404": 46,
+        "502": 1
+      },
+      "by_class": {
+        "non-classe": 24,
+        "navigateur-presume": 23
+      },
+      "days_seen": 6,
+      "first": "2026-08-10T08:48:02+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/autoconfig/config-v1.1.xml": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Go-http-client/1.1"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-13T01:33:17+00:00",
+      "last": "2026-08-13T01:33:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/autoconfig/mail.xml": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Go-http-client/1.1"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-13T01:33:16+00:00",
+      "last": "2026-08-13T01:33:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/autoconfig/mail/config-v1.1.xml": {
+      "requests": 12,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "Go-http-client/1.1",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Thunderbird/153.0.3",
+        "Mozilla/5.0 (compatible; MailClient/1.0)"
+      ],
+      "status_codes": {
+        "404": 12
+      },
+      "by_class": {
+        "navigateur-presume": 10,
+        "non-classe": 2
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T10:15:39+00:00",
+      "last": "2026-08-15T12:43:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bbf-not-found-6259b7c06e31eb6d": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-14T02:17:25+00:00",
+      "last": "2026-08-14T02:17:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bbf-not-found-7fbb221d17c1968c": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:128.0) Gecko/20100101 Firefox/128.0"
+      ],
+      "status_codes": {
+        "301": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-14T02:17:25+00:00",
+      "last": "2026-08-14T02:17:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bbf-not-found-9b04b69a7881395e": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (iPhone; CPU iPhone OS 16_6_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1"
+      ],
+      "status_codes": {
+        "302": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-14T02:17:25+00:00",
+      "last": "2026-08-14T02:17:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bbf-not-found-d6ada48b0d3e5e27": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "classique": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-14T02:17:24+00:00",
+      "last": "2026-08-14T02:17:24+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bbf-not-found-dec66639ee576da": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (X11; Linux x86_64; rv:132.0) Gecko/20100101 Firefox/132.0"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-14T02:17:25+00:00",
+      "last": "2026-08-14T02:17:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bbf-not-found-e83bdc3502bdc97e": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-14T02:17:24+00:00",
+      "last": "2026-08-14T02:17:24+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/caldav": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Thunderbird/153.0.3"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-15T12:39:39+00:00",
+      "last": "2026-08-15T12:39:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/carddav": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:153.0) Gecko/20100101 Thunderbird/153.0.3"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-15T12:39:38+00:00",
+      "last": "2026-08-15T12:39:38+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/change-password": {
+      "requests": 18,
+      "distinct_uas": 4,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "301": 1,
+        "404": 16,
+        "502": 1
+      },
+      "by_class": {
+        "navigateur-presume": 16,
+        "non-classe": 2
+      },
+      "days_seen": 5,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/classwithtostring.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-10T06:16:43+00:00",
+      "last": "2026-08-10T06:16:43+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/content.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:15+00:00",
+      "last": "2026-08-11T21:25:15+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/credentials.json": {
+      "requests": 3,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; OAI-SearchBot/1.3; +https://openai.com/searchbot)",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; ChatGPT-User/1.0; +https://openai.com/bot)"
+      ],
+      "status_codes": {
+        "404": 2,
+        "502": 1
+      },
+      "by_class": {
+        "user-triggered": 1,
+        "search-index": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T04:15:57+00:00",
+      "last": "2026-08-11T20:38:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/disagrsxr.php": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 4,
+        "404": 10
+      },
+      "by_class": {
+        "navigateur-presume": 3,
+        "non-classe": 11
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:24+00:00",
+      "last": "2026-08-16T20:00:49+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/dnt-policy.txt": {
+      "requests": 16,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; EFF DNT policy checker +https://www.eff.org/dnt-policy) for questions or concerns email dnt-policy at eff.org"
+      ],
+      "status_codes": {
+        "404": 16
+      },
+      "by_class": {
+        "navigateur-presume": 16
+      },
+      "days_seen": 8,
+      "first": "2026-08-10T02:06:51+00:00",
+      "last": "2026-08-17T01:59:29+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/email-verification": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/file.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:24+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/gecko-litespeed.php": {
+      "requests": 7,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 7
+      },
+      "by_class": {
+        "navigateur-presume": 7
+      },
+      "days_seen": 5,
+      "first": "2026-08-10T06:16:45+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/gelay.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:15+00:00",
+      "last": "2026-08-11T21:25:15+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/gpc.json": {
+      "requests": 20,
+      "distinct_uas": 4,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0) Gecko/20100101 Firefox/126.0",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)"
+      ],
+      "status_codes": {
+        "404": 20
+      },
+      "by_class": {
+        "non-classe": 4,
+        "navigateur-presume": 16
+      },
+      "days_seen": 5,
+      "first": "2026-08-10T23:08:11+00:00",
+      "last": "2026-08-16T15:23:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/http-message-signatures-directory": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/index.php": {
+      "requests": 29,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3,
+        "302": 1,
+        "404": 25
+      },
+      "by_class": {
+        "non-classe": 26,
+        "navigateur-presume": 3
+      },
+      "days_seen": 5,
+      "first": "2026-08-10T01:35:11+00:00",
+      "last": "2026-08-16T02:31:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/jwks.json": {
+      "requests": 227,
+      "distinct_uas": 5,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "Mozilla/5.0 (compatible; Amzn-SearchBot/1.0; +https://developer.amazon.com/support/amazonbot)",
+        "Mozilla/5.0 (compatible; Diffbot/1.0; +https://diffbot.com)",
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; Claude-User/1.0; +mailto:support@anthropic.com",
+        "anthropic-ai"
+      ],
+      "status_codes": {
+        "301": 4,
+        "404": 221,
+        "502": 2
+      },
+      "by_class": {
+        "non-classe": 214,
+        "training": 10,
+        "user-triggered": 1,
+        "navigateur-presume": 2
+      },
+      "days_seen": 9,
+      "first": "2026-08-09T23:53:10+00:00",
+      "last": "2026-08-17T08:49:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/logs233/index.php": {
+      "requests": 16,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 5,
+        "404": 11
+      },
+      "by_class": {
+        "non-classe": 12,
+        "navigateur-presume": 4
+      },
+      "days_seen": 5,
+      "first": "2026-08-10T05:49:20+00:00",
+      "last": "2026-08-16T06:20:24+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mail.xml": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Go-http-client/1.1"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-13T01:33:18+00:00",
+      "last": "2026-08-13T01:33:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mail/config-v1.1.xml": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Go-http-client/1.1"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-13T01:33:17+00:00",
+      "last": "2026-08-13T01:33:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp-server.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp.json": {
+      "requests": 4,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "mcpsee-observatory/0.1.0 (+https://mcpsee.com)"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "non-classe": 4
+      },
+      "days_seen": 2,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-15T23:00:41+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp/server-card.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp/server.json": {
+      "requests": 4,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "mcpsee-observatory/0.1.0 (+https://mcpsee.com)"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "non-classe": 4
+      },
+      "days_seen": 2,
+      "first": "2026-08-12T11:02:48+00:00",
+      "last": "2026-08-15T23:00:41+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/nodeinfo": {
+      "requests": 4,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "non-classe": 4
+      },
+      "days_seen": 1,
+      "first": "2026-08-10T23:08:21+00:00",
+      "last": "2026-08-10T23:08:26+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/oauth-authorization-server": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/oauth-protected-resource": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/openid-configuration": {
+      "requests": 28,
+      "distinct_uas": 4,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)",
+        "python-httpx/0.28.1"
+      ],
+      "status_codes": {
+        "404": 27,
+        "502": 1
+      },
+      "by_class": {
+        "non-classe": 26,
+        "navigateur-presume": 2
+      },
+      "days_seen": 4,
+      "first": "2026-08-10T08:48:02+00:00",
+      "last": "2026-08-14T06:49:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/passkey-endpoints": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/about.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:25+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/ckyocyyp.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:25+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/index.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:15+00:00",
+      "last": "2026-08-11T21:25:15+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/mariju.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:25+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/worksec.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:25+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/xmrlpc.php": {
+      "requests": 6,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3,
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 6
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:26+00:00",
+      "last": "2026-08-16T01:08:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/privacy-sandbox-attestations.json": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/radio.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:26+00:00",
+      "last": "2026-08-16T01:08:19+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/related-website-set.json": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200/": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/security.txt": {
+      "requests": 138,
+      "distinct_uas": 24,
+      "uas_sample": [
+        "",
+        "DNSCrawler/1.0 (+https://crawler.example/about)",
+        "FraunhoferSIT-SecurityTxtResearch/1.0 (RFC 9116 adoption study; Fraunhofer Institute for Secure Information Technology SIT; contact: tobias.gattermayer@sit.fraunhofer.de)",
+        "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity",
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 1,
+        "404": 116,
+        "502": 21
+      },
+      "by_class": {
+        "non-classe": 72,
+        "navigateur-presume": 61,
+        "search-index": 3,
+        "classique": 2
+      },
+      "days_seen": 9,
+      "first": "2026-08-09T23:02:36+00:00",
+      "last": "2026-08-17T07:57:24+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/stripe.txt": {
+      "requests": 6,
+      "distinct_uas": 4,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:127.0) Gecko/20100101 Firefox/127.0"
+      ],
+      "status_codes": {
+        "301": 1,
+        "404": 4,
+        "502": 1
+      },
+      "by_class": {
+        "navigateur-presume": 6
+      },
+      "days_seen": 2,
+      "first": "2026-08-13T07:54:20+00:00",
+      "last": "2026-08-17T00:47:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/stripe/": {
+      "requests": 6,
+      "distinct_uas": 4,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 14.5; rv:127.0) Gecko/20100101 Firefox/127.0",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 1,
+        "404": 4,
+        "502": 1
+      },
+      "by_class": {
+        "navigateur-presume": 6
+      },
+      "days_seen": 2,
+      "first": "2026-08-13T07:54:20+00:00",
+      "last": "2026-08-17T00:47:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/traffic-advice": {
+      "requests": 679,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Chrome Privacy Preserving Prefetch Proxy"
+      ],
+      "status_codes": {
+        "404": 679
+      },
+      "by_class": {
+        "non-classe": 679
+      },
+      "days_seen": 9,
+      "first": "2026-08-09T23:51:54+00:00",
+      "last": "2026-08-17T08:22:14+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/trust.txt": {
+      "requests": 4,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; WellKnownBot/0.1; +https://well-known.dev/about/#bot)"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "non-classe": 4
+      },
+      "days_seen": 1,
+      "first": "2026-08-10T23:09:00+00:00",
+      "last": "2026-08-10T23:09:10+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ucp": {
+      "requests": 34,
+      "distinct_uas": 6,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0) Gecko/20100101 Firefox/126.0",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201",
+        "SumvinUCPCrawler/0.1 (+https://sumvin.com/crawler; crawler@sumvin.com)",
+        "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
+      ],
+      "status_codes": {
+        "404": 34
+      },
+      "by_class": {
+        "non-classe": 18,
+        "navigateur-presume": 16
+      },
+      "days_seen": 8,
+      "first": "2026-08-10T01:51:30+00:00",
+      "last": "2026-08-17T01:35:51+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/web-identity": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/webauthn": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 14
+      },
+      "days_seen": 4,
+      "first": "2026-08-12T12:34:39+00:00",
+      "last": "2026-08-16T10:29:56+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/webmcp": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/webmcp.json": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T09:35:18+00:00",
+      "last": "2026-08-11T09:35:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/wp-links-opml.php": {
+      "requests": 14,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 4,
+        "404": 10
+      },
+      "by_class": {
+        "navigateur-presume": 3,
+        "non-classe": 11
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:26+00:00",
+      "last": "2026-08-16T20:00:41+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/wp-login.php": {
+      "requests": 8,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "301": 4,
+        "404": 4
+      },
+      "by_class": {
+        "navigateur-presume": 3,
+        "non-classe": 5
+      },
+      "days_seen": 3,
+      "first": "2026-08-11T19:46:27+00:00",
+      "last": "2026-08-16T02:31:19+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/wp-signup.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/114.0.0.0 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-11T21:25:16+00:00",
+      "last": "2026-08-11T21:25:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/zaza.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        ""
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-10T01:35:07+00:00",
+      "last": "2026-08-10T01:35:07+00:00",
+      "in_reference_list": false
+    },
+    "/ai.txt": {
+      "requests": 5,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; SEOJuice-SearchBot/1.0; +https://seojuice.io/bot",
+        "PipericBot/1.0 (+https://piperic.com/bot)"
+      ],
+      "status_codes": {
+        "301": 3,
+        "302": 1,
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 5
+      },
+      "days_seen": 2,
+      "first": "2026-08-10T20:15:55+00:00",
+      "last": "2026-08-14T23:51:17+00:00",
+      "in_reference_list": true
+    },
+    "/llms-full.txt": {
+      "requests": 5,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "<site>/1.0 (SEO Audit Bot; +https://<site>.com/)",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 5
+      },
+      "by_class": {
+        "navigateur-presume": 4,
+        "non-classe": 1
+      },
+      "days_seen": 2,
+      "first": "2026-08-14T19:46:24+00:00",
+      "last": "2026-08-16T05:22:09+00:00",
+      "in_reference_list": true
+    },
+    "/llms.txt": {
+      "requests": 45,
+      "distinct_uas": 18,
+      "uas_sample": [
+        "<site>/1.0 (SEO Audit Bot; +https://<site>.com/)",
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "BotWitness/1.0 (+https://bot-witness.com/bot; contact: hello@bot-witness.com)",
+        "LLMS-Txt-Scanner/1.0 (Research)",
+        "Mozilla/5.0 (Linux; Android 12; SAMSUNG SM-A415F) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/23.0 Chrome/115.0.0.0 Mobile Safari/537.3",
+        "Mozilla/5.0 (Linux; Android 8.1.0; Moto G (4)) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Mobile Safari/537.36 PTST/260802.202201"
+      ],
+      "status_codes": {
+        "301": 11,
+        "302": 20,
+        "404": 14
+      },
+      "by_class": {
+        "navigateur-presume": 30,
+        "non-classe": 15
+      },
+      "days_seen": 8,
+      "first": "2026-08-10T04:04:54+00:00",
+      "last": "2026-08-17T05:44:42+00:00",
+      "in_reference_list": true
+    },
+    "/robots.txt": {
+      "requests": 19704,
+      "distinct_uas": 348,
+      "uas_sample": [
+        "",
+        "<site>/1.0 (SEO Audit Bot; +https://<site>.com/)",
+        "AIWebIndex/2.0 (+https://lyrenth.com/bot; AI-readable web index)",
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "AliyunSecBot/Aliyun (AliyunSecBot@service.alibaba.com)",
+        "Apache-HttpClient/4.5.9 (Java/1.8.0_492)"
+      ],
+      "status_codes": {
+        "200": 13359,
+        "206": 206,
+        "301": 475,
+        "302": 117,
+        "304": 8,
+        "404": 5510,
+        "499": 1,
+        "502": 28
+      },
+      "by_class": {
+        "non-classe": 5418,
+        "classique": 2629,
+        "training": 4846,
+        "navigateur-presume": 6219,
+        "search-index": 576,
+        "user-triggered": 16
+      },
+      "days_seen": 9,
+      "first": "2026-08-09T23:01:11+00:00",
+      "last": "2026-08-17T09:10:35+00:00",
+      "in_reference_list": true
+    },
+    "/sitemap.xml": {
+      "requests": 139,
+      "distinct_uas": 34,
+      "uas_sample": [
+        "",
+        "<site>/1.0 (SEO Audit Bot; +https://<site>.com/)",
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "GidoraBot/1.0 (+https://search.gidora.com/about/bot; mailto:crawler@gidora.com)",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_12_3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/56.0.2924.87 Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0"
+      ],
+      "status_codes": {
+        "301": 18,
+        "302": 26,
+        "404": 74,
+        "502": 21
+      },
+      "by_class": {
+        "non-classe": 47,
+        "navigateur-presume": 35,
+        "training": 56,
+        "search-index": 1
+      },
+      "days_seen": 9,
+      "first": "2026-08-09T23:02:34+00:00",
+      "last": "2026-08-17T08:32:44+00:00",
+      "in_reference_list": true
+    }
+  },
+  "agentic_paths_never_requested": [
+    "/.well-known/agent-skills",
+    "/.well-known/mcp"
+  ],
+  "wellknown_discovered": {
+    "/.well-known/traffic-advice": 679,
+    "/.well-known/jwks.json": 227,
+    "/.well-known/security.txt": 138,
+    "/.well-known/assetlinks.json": 47,
+    "/.well-known/apple-app-site-association": 47,
+    "/.well-known/": 39,
+    "/.well-known/ucp": 34,
+    "/.well-known/acme-challenge/index.php": 32,
+    "/.well-known/index.php": 29,
+    "/.well-known/openid-configuration": 28,
+    "/.well-known/about.php": 25,
+    "/.well-known/gpc.json": 20,
+    "/.well-known/change-password": 18,
+    "/.well-known/dnt-policy.txt": 16,
+    "/.well-known/logs233/index.php": 16,
+    "/.well-known/disagrsxr.php": 14,
+    "/.well-known/wp-links-opml.php": 14,
+    "/.well-known/related-website-set.json": 14,
+    "/.well-known/web-identity": 14,
+    "/.well-known/passkey-endpoints": 14,
+    "/.well-known/privacy-sandbox-attestations.json": 14,
+    "/.well-known/webauthn": 14,
+    "/.well-known/email-verification": 14,
+    "/.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200/": 14,
+    "/.well-known/autoconfig/mail/config-v1.1.xml": 12,
+    "/.well-known/acme-challenge/disagrsxr.php": 12,
+    "/.well-known/acme-challenge/": 8,
+    "/.well-known/wp-login.php": 8,
+    "/.well-known/gecko-litespeed.php": 7,
+    "/.well-known/pki-validation/xmrlpc.php": 6,
+    "/.well-known/stripe/": 6,
+    "/.well-known/stripe.txt": 6,
+    "/.well-known/acme-challenge/*": 5,
+    "/.well-known/*": 5,
+    "/.well-known/adagents.json": 4,
+    "/.well-known/nodeinfo": 4,
+    "/.well-known/trust.txt": 4,
+    "/.well-known/mcp.json": 4,
+    "/.well-known/mcp/server.json": 4,
+    "/.well-known/acme-challenge/file.php": 3,
+    "/.well-known/credentials.json": 3,
+    "/.well-known/acme-challenge/admin.php": 3,
+    "/.well-known/acme-challenge/content.php": 3,
+    "/.well-known/acme-challenge/file": 3,
+    "/.well-known/file.php": 3,
+    "/.well-known/pki-validation/about.php": 3,
+    "/.well-known/pki-validation/ckyocyyp.php": 3,
+    "/.well-known/pki-validation/mariju.php": 3,
+    "/.well-known/pki-validation/worksec.php": 3,
+    "/.well-known/radio.php": 3,
+    "/.well-known/acme-challenge/inputs.php": 3,
+    "/.well-known/acme-challenge/about.php": 3,
+    "/.well-known/acme-challenge/xmrlpc.php": 3,
+    "/.well-known/content.php": 3,
+    "/.well-known/gelay.php": 3,
+    "/.well-known/pki-validation/index.php": 3,
+    "/.well-known/wp-signup.php": 3,
+    "/.well-known/acme-challenge/zmfm.php": 3,
+    "/.well-known/http-message-signatures-directory": 2,
+    "/.well-known/oauth-protected-resource": 2,
+    "/.well-known/api-catalog": 2,
+    "/.well-known/agent-skills/index.json": 2,
+    "/.well-known/acp.json": 2,
+    "/.well-known/agents.json": 2,
+    "/.well-known/ai-catalog.json": 2,
+    "/.well-known/mcp/server-card.json": 2,
+    "/.well-known/oauth-authorization-server": 2,
+    "/.well-known/mcp-server.json": 2,
+    "/.well-known/agent.json": 2,
+    "/.well-known/agent-card.json": 2,
+    "/.well-known/webmcp.json": 2,
+    "/.well-known/webmcp": 2,
+    "/.well-known/autoconfig/mail.xml": 2,
+    "/.well-known/autoconfig/config-v1.1.xml": 2,
+    "/.well-known/mail/config-v1.1.xml": 2,
+    "/.well-known/mail.xml": 2,
+    "/.well-known/bbf-not-found-e83bdc3502bdc97e": 2,
+    "/.well-known/bbf-not-found-d6ada48b0d3e5e27": 2,
+    "/.well-known/bbf-not-found-dec66639ee576da": 2,
+    "/.well-known/ai.txt": 2,
+    "/.well-known/carddav": 2,
+    "/.well-known/caldav": 2,
+    "/.well-known/ai-plugin.json": 2,
+    "/.well-known/zaza.php": 1,
+    "/.well-known/classwithtostring.php": 1,
+    "/.well-known/bbf-not-found-7fbb221d17c1968c": 1,
+    "/.well-known/bbf-not-found-9b04b69a7881395e": 1,
+    "/.well-known/bbf-not-found-6259b7c06e31eb6d": 1
+  },
+  "ai_referers": {
+    "visits": {
+      "ChatGPT": 60,
+      "Gemini": 8,
+      "Copilot": 10,
+      "Claude": 7
+    },
+    "landing_pages": {},
+    "landing_pages_withheld": {
+      "paths_withheld": 24,
+      "paths_withheld_by_source": {
+        "ChatGPT": 15,
+        "Gemini": 6,
+        "Copilot": 1,
+        "Claude": 2
+      },
+      "reason": "Les chemins d'atterrissage sont des slugs d'articles et des references produit. Ils se recherchent tels quels, et une seule recherche nomme le site. Ce corpus est anonymise par sa FORME, jamais par son nom : publier ces chemins annulerait cet anonymat. Les comptes sont conserves, les chemins ne sont pas publies. Le nombre de visites par source (ai_referers.visits), la tendance par jour (ai_referers.by_day) et le comptage hors navigateur (ai_referers.same_referer_on_non_browser_ua) sont publies a l'identique."
+    },
+    "by_day": {
+      "ChatGPT": {
+        "2026-08-10": 7,
+        "2026-08-11": 7,
+        "2026-08-12": 8,
+        "2026-08-13": 3,
+        "2026-08-14": 9,
+        "2026-08-15": 6,
+        "2026-08-16": 15,
+        "2026-08-17": 5
+      },
+      "Gemini": {
+        "2026-08-10": 2,
+        "2026-08-11": 3,
+        "2026-08-13": 1,
+        "2026-08-14": 1,
+        "2026-08-16": 1
+      },
+      "Copilot": {
+        "2026-08-11": 1,
+        "2026-08-12": 2,
+        "2026-08-14": 6,
+        "2026-08-15": 1
+      },
+      "Claude": {
+        "2026-08-12": 4,
+        "2026-08-14": 3
+      }
+    },
+    "same_referer_on_non_browser_ua": {}
+  },
+  "scanner_signature_paths": {
+    "/.env": 737,
+    "/.git/config": 709,
+    "/.git/head": 659,
+    "/.aws/credentials": 656,
+    "/.aws/config": 614,
+    "/.git-credentials": 583,
+    "/.gitlab-ci.yml": 555,
+    "/.gitconfig": 545,
+    "/.github/workflows/deploy.yml": 545,
+    "/.env.local": 536,
+    "/.env.production": 535,
+    "/wp-login.php": 529,
+    "/.env.example": 529,
+    "/.env.backup": 520,
+    "/.env.bak": 514,
+    "/.env.old": 499,
+    "/api/.env": 470,
+    "/backend/.env": 460,
+    "/admin/.env": 439,
+    "/config/.env": 436,
+    "/.docker/config.json": 367,
+    "/.github/.env": 355,
+    "/.svn/entries": 330,
+    "/.ssh/id_rsa": 322,
+    "/.ssh/id_ed25519": 317,
+    "/.ssh/config": 315,
+    "/.ssh/id_ecdsa": 312,
+    "/.vscode/launch.json": 309,
+    "/.ssh/id_dsa": 306,
+    "/.ssh/authorized_keys": 296,
+    "/.ssh/known_hosts": 293,
+    "/.openclaw/.env": 282,
+    "/.env.dev": 271,
+    "/laravel/.env": 269,
+    "/.hermes/.env": 266,
+    "/.continue/config.json": 259,
+    "/core/.env": 259,
+    "/public/.env": 253,
+    "/.env.swp": 252,
+    "/web/.env": 252
+  },
+  "unclassified_user_agents": {
+    "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)": 11924161,
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 193416,
+    "curl/7.84.0": 164157,
+    "Mozilla/5.0 (compatible;PetalBot;+https://webmaster.petalsearch.com/site/petalbot)": 161309,
+    "Mozilla/5.0 (compatible; TunisiaTimesBot/0.1; +https://tunisiatimes.tn)": 145154,
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 99659,
+    "rss-parser": 63634,
+    "meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)": 56498,
+    "ImageBot/1.0 (compatible; research crawler; +https://github.com/rom1504/img2dataset; opt-out: abuse.notification.dcomp12b@gmail.com;": 52417,
+    "<site>/1.0 (SEO Audit Bot; +https://<site>.com/)": 46688,
+    "anthropic-ai": 41749,
+    "UniversalFeedParser/5.2.1 +https://code.google.com/p/feedparser/": 32503,
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 21474,
+    "Mozilla/5.0 (compatible; Diffbot/1.0; +https://diffbot.com)": 19312,
+    "Dart/3.10 (dart:io)": 18182,
+    "newspaper/0.9.3.1": 18103,
+    "Python-urllib/2.7": 17982,
+    "Python/3.13 aiohttp/3.14.1": 14581,
+    "Mozilla/5.0 (compatible; DataForSeoBot/1.0; +https://dataforseo.com/dataforseo-bot)": 14492,
+    "Mozilla/5.0 (Linux; Android 7.0;) AppleWebKit/537.36 (HTML, like Gecko) Mobile Safari/537.36 (compatible; PetalBot;+https://webmaster.petalsearch.com/site/petalbot)": 14332,
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/cra": 13632,
+    "Mozilla/5.0 (compatible; MJ12bot/v1.4.8; http://mj12bot.com/)": 12612,
+    "FeedBurner/1.0 (http://www.FeedBurner.com)": 9608,
+    "Mediapartners-Google": 8475,
+    "Scrapy/2.12.0 (+https://scrapy.org)": 8260,
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; YouBot/1.0; +https://docs.you.com/youbot; env:prod) Chrome/142.0.0.0 Safari/537.36": 8162,
+    "Sogou web spider/4.0(+http://www.sogou.com/docs/help/webmasters.htm#07)": 6626,
+    "pc": 6470,
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64; trendictionbot0.5.0; trendiction search; http://www.trendiction.de/bot; please let us know of any problems; web at trendiction.com) Gecko/20100101 Firefox/125.0": 6326,
+    "Mozilla/5.0+(compatible; UptimeRobot/2.0; http://www.uptimerobot.com/)": 6308,
+    "Java/11.0.24": 6136,
+    "curl/8.7.1": 5081,
+    "Mozilla/5.0 (compatible; archive.org_bot +http://archive.org/details/archive.org_bot) Zeno/d3712ae warc/v0.8.99": 5012,
+    "Beloud/1.0 (https://www.beloud.com)": 4420,
+    "Mozilla/5.0 (Linux; Android 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Mobile Safari/537.36 (compatible; TikTokSpider; ttspider-feedback@tiktok.com)": 4262,
+    "Dalvik/2.1.0 (Linux; U; Android 12; SM-A125F Build/SP1A.210812.016)": 4041,
+    "Dalvik/2.1.0 (Linux; U; Android 13; SM-A032F Build/TP1A.220624.014)": 3990,
+    "Dart/3.7 (dart:io)": 3976,
+    "Dalvik/2.1.0 (Linux; U; Android 12; SM-A217F Build/SP1A.210812.016)": 3798,
+    "Dalvik/2.1.0 (Linux; U; Android 13; SM-A127F Build/TP1A.220624.014)": 3138
+  }
+}

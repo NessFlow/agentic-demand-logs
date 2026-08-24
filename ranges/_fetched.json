@@ -1,0 +1,106 @@
+{
+  "anthropic-bots": {
+    "creation_time_declared": "2026-08-18T23:56:36Z",
+    "fetched_at": "2026-08-23T12:31:27+00:00",
+    "http_status": 200,
+    "prefix_count": 26,
+    "sha256": "8b2b107cbf0a92b3e2efecbb549a7a7d61b262fa18994af5f432c2d282c3ff94",
+    "url": "https://claude.com/crawling/bots.json"
+  },
+  "apple-applebot": {
+    "creation_time_declared": "2026-07-31T10:00:00.000000",
+    "fetched_at": "2026-08-23T12:31:33+00:00",
+    "http_status": 200,
+    "prefix_count": 33,
+    "sha256": "b845bdfb29aae14da031eab82d7f366dd295f8ea4bc4ef5fe3ce850c94b779b8",
+    "url": "https://search.developer.apple.com/applebot.json"
+  },
+  "bing-bingbot": {
+    "creation_time_declared": "2024-01-03T10:00:00.121331",
+    "fetched_at": "2026-08-23T12:31:32+00:00",
+    "http_status": 200,
+    "prefix_count": 28,
+    "sha256": "a2d1cf229544205a24c61fb7c459408b1afe18f9fd5b172fe181f0eb73c1594d",
+    "url": "https://www.bing.com/toolbox/bingbot.json"
+  },
+  "duckduckgo-bot": {
+    "creation_time_declared": "2026-07-03T15:15:37.000000",
+    "fetched_at": "2026-08-23T12:31:28+00:00",
+    "http_status": 200,
+    "prefix_count": 481,
+    "sha256": "48937109ec4302510dc989139e54c7e100f6f30e59ccf8905cb6c2f3370e91f4",
+    "url": "https://duckduckgo.com/duckduckbot.json"
+  },
+  "google-googlebot": {
+    "creation_time_declared": "2026-08-21T14:45:42.000000",
+    "fetched_at": "2026-08-23T12:31:29+00:00",
+    "http_status": 200,
+    "prefix_count": 315,
+    "sha256": "4bd1b0dc8cadea554961e7b6013715ccad764eb330392818ca50d972536b4422",
+    "url": "https://developers.google.com/search/apis/ipranges/googlebot.json"
+  },
+  "google-special-crawlers": {
+    "creation_time_declared": "2026-08-21T14:46:19.000000",
+    "fetched_at": "2026-08-23T12:31:30+00:00",
+    "http_status": 200,
+    "prefix_count": 270,
+    "sha256": "8f0c91c7b414dfd2f01e1645441901f791c16cadd1a64215b62cbc728f611259",
+    "url": "https://developers.google.com/search/apis/ipranges/special-crawlers.json"
+  },
+  "google-user-triggered": {
+    "creation_time_declared": "2026-08-21T14:45:40.000000",
+    "fetched_at": "2026-08-23T12:31:31+00:00",
+    "http_status": 200,
+    "prefix_count": 1056,
+    "sha256": "d1909e3eeca1d80d5192b5856f70eed19ce597ed79fde3bc24aac61721bba734",
+    "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers.json"
+  },
+  "google-user-triggered-google": {
+    "creation_time_declared": "2026-08-21T14:45:49.000000",
+    "fetched_at": "2026-08-23T12:31:32+00:00",
+    "http_status": 200,
+    "prefix_count": 494,
+    "sha256": "929b9086ee9a29e83ff2a07e684410b6123e7551454b7f5034c4581b1d93c822",
+    "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers-google.json"
+  },
+  "openai-chatgpt-user": {
+    "creation_time_declared": "2026-08-14T20:03:38.055838",
+    "fetched_at": "2026-08-23T12:31:27+00:00",
+    "http_status": 200,
+    "prefix_count": 204,
+    "sha256": "812f11df46d6fcac5779082dba32f7e2d571673f72b3e63b10ef706a25420996",
+    "url": "https://openai.com/chatgpt-user.json"
+  },
+  "openai-gptbot": {
+    "creation_time_declared": "2025-10-30T11:00:00.000000",
+    "fetched_at": "2026-08-23T12:31:27+00:00",
+    "http_status": 200,
+    "prefix_count": 21,
+    "sha256": "be778b84e1b5436be6ab9d6139ba2b3d6a98c1f581e038ec386e3a7d44cbfe50",
+    "url": "https://openai.com/gptbot.json"
+  },
+  "openai-searchbot": {
+    "creation_time_declared": "2026-01-02T11:00:00.000000",
+    "fetched_at": "2026-08-23T12:31:27+00:00",
+    "http_status": 200,
+    "prefix_count": 35,
+    "sha256": "e757b3ed5b84ac71976c02f17d9a77385e7acaf5b50e17c7b60f7e5a9876f102",
+    "url": "https://openai.com/searchbot.json"
+  },
+  "perplexity-bot": {
+    "creation_time_declared": "2025-02-07T16:56:00.000000",
+    "fetched_at": "2026-08-23T12:31:27+00:00",
+    "http_status": 200,
+    "prefix_count": 8,
+    "sha256": "2688b50802b42611b412f8ac3bc614248d0eab00d74f4ceda41cb78526bde6b2",
+    "url": "https://www.perplexity.ai/perplexitybot.json"
+  },
+  "perplexity-user": {
+    "creation_time_declared": "2025-10-17T10:17:00.000000",
+    "fetched_at": "2026-08-23T12:31:27+00:00",
+    "http_status": 200,
+    "prefix_count": 4,
+    "sha256": "23e55350c44ac51a8a6e7ed786d861db8bc62886fd1cfc228dfa467127223e48",
+    "url": "https://www.perplexity.ai/perplexity-user.json"
+  }
+}

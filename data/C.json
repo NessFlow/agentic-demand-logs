@@ -1,0 +1,5232 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-23T13:35:59+00:00",
+  "corpus": {
+    "id": "C",
+    "description": "E-commerce généraliste national, catalogue étendu, forte profondeur d'URL",
+    "pays": "TN",
+    "secteur": "E-commerce généraliste (électroménager, informatique, TV, gaming)",
+    "stack": "Magento sur PHP, nginx à l'origine",
+    "cdn": "yes",
+    "pages_indexables_ordre": "aucun /sitemap.xml : 404 mesuré le 2026-08-23",
+    "distinct_2xx_paths_classic_crawlers": 14709,
+    "distinct_2xx_paths_capped": 0,
+    "distinct_2xx_paths_cap": 2000000,
+    "log_format": "nginx combined, +0000",
+    "source_count": 1,
+    "source_label": "rotations concaténées en un fichier"
+  },
+  "window": {
+    "requested_from": null,
+    "requested_to": null,
+    "observed_first": "2026-07-21T00:00:02+00:00",
+    "observed_last": "2026-08-04T08:49:24+00:00",
+    "observed_days": 14.3676,
+    "calendar_days_with_traffic": 15
+  },
+  "parsing": {
+    "lines_read": 2838859,
+    "lines_unparsed": 0,
+    "lines_out_of_window": 0,
+    "requests": 2838859,
+    "unclassified_ua_dropped_requests": 0,
+    "requests_without_user_agent": 31016,
+    "requests_from_observer_tooling": 0,
+    "unparsed_share": 0.0,
+    "unparsed_samples": [],
+    "unclassified_ua_cap": 150000,
+    "unclassified_ua_kept_distinct": 1503,
+    "unclassified_ua_dropped_distinct": 0
+  },
+  "verification_setup": {
+    "rdns_enabled": true,
+    "rdns_cap": 25000,
+    "rdns_addresses_capped": 0,
+    "rdns_addresses_resolved": 4915,
+    "missing_range_files": [],
+    "range_manifest": {
+      "anthropic-bots": {
+        "creation_time_declared": "2026-08-18T23:56:36Z",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 26,
+        "sha256": "8b2b107cbf0a92b3e2efecbb549a7a7d61b262fa18994af5f432c2d282c3ff94",
+        "url": "https://claude.com/crawling/bots.json"
+      },
+      "apple-applebot": {
+        "creation_time_declared": "2026-07-31T10:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:33+00:00",
+        "http_status": 200,
+        "prefix_count": 33,
+        "sha256": "b845bdfb29aae14da031eab82d7f366dd295f8ea4bc4ef5fe3ce850c94b779b8",
+        "url": "https://search.developer.apple.com/applebot.json"
+      },
+      "bing-bingbot": {
+        "creation_time_declared": "2024-01-03T10:00:00.121331",
+        "fetched_at": "2026-08-23T12:31:32+00:00",
+        "http_status": 200,
+        "prefix_count": 28,
+        "sha256": "a2d1cf229544205a24c61fb7c459408b1afe18f9fd5b172fe181f0eb73c1594d",
+        "url": "https://www.bing.com/toolbox/bingbot.json"
+      },
+      "duckduckgo-bot": {
+        "creation_time_declared": "2026-07-03T15:15:37.000000",
+        "fetched_at": "2026-08-23T12:31:28+00:00",
+        "http_status": 200,
+        "prefix_count": 481,
+        "sha256": "48937109ec4302510dc989139e54c7e100f6f30e59ccf8905cb6c2f3370e91f4",
+        "url": "https://duckduckgo.com/duckduckbot.json"
+      },
+      "google-googlebot": {
+        "creation_time_declared": "2026-08-21T14:45:42.000000",
+        "fetched_at": "2026-08-23T12:31:29+00:00",
+        "http_status": 200,
+        "prefix_count": 315,
+        "sha256": "4bd1b0dc8cadea554961e7b6013715ccad764eb330392818ca50d972536b4422",
+        "url": "https://developers.google.com/search/apis/ipranges/googlebot.json"
+      },
+      "google-special-crawlers": {
+        "creation_time_declared": "2026-08-21T14:46:19.000000",
+        "fetched_at": "2026-08-23T12:31:30+00:00",
+        "http_status": 200,
+        "prefix_count": 270,
+        "sha256": "8f0c91c7b414dfd2f01e1645441901f791c16cadd1a64215b62cbc728f611259",
+        "url": "https://developers.google.com/search/apis/ipranges/special-crawlers.json"
+      },
+      "google-user-triggered": {
+        "creation_time_declared": "2026-08-21T14:45:40.000000",
+        "fetched_at": "2026-08-23T12:31:31+00:00",
+        "http_status": 200,
+        "prefix_count": 1056,
+        "sha256": "d1909e3eeca1d80d5192b5856f70eed19ce597ed79fde3bc24aac61721bba734",
+        "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers.json"
+      },
+      "google-user-triggered-google": {
+        "creation_time_declared": "2026-08-21T14:45:49.000000",
+        "fetched_at": "2026-08-23T12:31:32+00:00",
+        "http_status": 200,
+        "prefix_count": 494,
+        "sha256": "929b9086ee9a29e83ff2a07e684410b6123e7551454b7f5034c4581b1d93c822",
+        "url": "https://developers.google.com/search/apis/ipranges/user-triggered-fetchers-google.json"
+      },
+      "openai-chatgpt-user": {
+        "creation_time_declared": "2026-08-14T20:03:38.055838",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 204,
+        "sha256": "812f11df46d6fcac5779082dba32f7e2d571673f72b3e63b10ef706a25420996",
+        "url": "https://openai.com/chatgpt-user.json"
+      },
+      "openai-gptbot": {
+        "creation_time_declared": "2025-10-30T11:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 21,
+        "sha256": "be778b84e1b5436be6ab9d6139ba2b3d6a98c1f581e038ec386e3a7d44cbfe50",
+        "url": "https://openai.com/gptbot.json"
+      },
+      "openai-searchbot": {
+        "creation_time_declared": "2026-01-02T11:00:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 35,
+        "sha256": "e757b3ed5b84ac71976c02f17d9a77385e7acaf5b50e17c7b60f7e5a9876f102",
+        "url": "https://openai.com/searchbot.json"
+      },
+      "perplexity-bot": {
+        "creation_time_declared": "2025-02-07T16:56:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 8,
+        "sha256": "2688b50802b42611b412f8ac3bc614248d0eab00d74f4ceda41cb78526bde6b2",
+        "url": "https://www.perplexity.ai/perplexitybot.json"
+      },
+      "perplexity-user": {
+        "creation_time_declared": "2025-10-17T10:17:00.000000",
+        "fetched_at": "2026-08-23T12:31:27+00:00",
+        "http_status": 200,
+        "prefix_count": 4,
+        "sha256": "23e55350c44ac51a8a6e7ed786d861db8bc62886fd1cfc228dfa467127223e48",
+        "url": "https://www.perplexity.ai/perplexity-user.json"
+      }
+    }
+  },
+  "classes": {
+    "requests": {
+      "non-classe": 546920,
+      "navigateur-presume": 2129634,
+      "classique": 98595,
+      "training": 58620,
+      "user-triggered": 2916,
+      "search-index": 2174
+    },
+    "status_families": {
+      "non-classe": {
+        "2": 406714,
+        "3": 23682,
+        "4": 78121,
+        "5": 38403
+      },
+      "navigateur-presume": {
+        "2": 2029930,
+        "3": 41152,
+        "4": 55163,
+        "5": 3388,
+        "1": 1
+      },
+      "classique": {
+        "2": 88192,
+        "4": 6586,
+        "3": 3644,
+        "5": 173
+      },
+      "training": {
+        "2": 57282,
+        "4": 1051,
+        "3": 276,
+        "5": 11
+      },
+      "user-triggered": {
+        "2": 2789,
+        "3": 61,
+        "4": 66
+      },
+      "search-index": {
+        "2": 1878,
+        "4": 141,
+        "3": 154,
+        "5": 1
+      }
+    }
+  },
+  "agents": {
+    "AdsBot-Google": {
+      "class": "non-classe",
+      "operator": "google",
+      "requests": 274,
+      "distinct_ips": 12,
+      "status_families": {
+        "3": 51,
+        "2": 217,
+        "4": 6
+      },
+      "identity_requests": {
+        "verifie": 274
+      },
+      "identity_addresses": {
+        "verifie": 12
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": null
+    },
+    "AhrefsBot": {
+      "class": "non-classe",
+      "operator": null,
+      "requests": 6632,
+      "distinct_ips": 1919,
+      "status_families": {
+        "2": 6503,
+        "4": 105,
+        "3": 24
+      },
+      "identity_requests": {
+        "non-verifiable": 6632
+      },
+      "identity_addresses": {
+        "non-verifiable": 1919
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 32,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Amazonbot": {
+      "class": "training",
+      "operator": "amazon",
+      "requests": 6352,
+      "distinct_ips": 433,
+      "status_families": {
+        "2": 6278,
+        "3": 31,
+        "4": 43
+      },
+      "identity_requests": {
+        "verifie": 6324,
+        "usurpation-presumee": 28
+      },
+      "identity_addresses": {
+        "verifie": 432,
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 16,
+      "distinct_address_blocks": 430,
+      "busiest_address_share_of_spoofed": {
+        "requests": 28,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "Applebot": {
+      "class": "search-index",
+      "operator": "apple",
+      "requests": 286,
+      "distinct_ips": 216,
+      "status_families": {
+        "2": 255,
+        "4": 18,
+        "3": 12,
+        "5": 1
+      },
+      "identity_requests": {
+        "verifie": 261,
+        "usurpation-presumee": 25
+      },
+      "identity_addresses": {
+        "verifie": 214,
+        "usurpation-presumee": 2
+      },
+      "requests_on_scanner_signature_paths": 15,
+      "distinct_address_blocks": 11,
+      "busiest_address_share_of_spoofed": {
+        "requests": 25,
+        "addresses": 2,
+        "busiest_share": 0.92
+      }
+    },
+    "Baiduspider": {
+      "class": "classique",
+      "operator": "baidu",
+      "requests": 111,
+      "distinct_ips": 5,
+      "status_families": {
+        "4": 87,
+        "3": 22,
+        "2": 2
+      },
+      "identity_requests": {
+        "usurpation-presumee": 111
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 5
+      },
+      "requests_on_scanner_signature_paths": 30,
+      "distinct_address_blocks": 5,
+      "busiest_address_share_of_spoofed": {
+        "requests": 111,
+        "addresses": 5,
+        "busiest_share": 0.5856
+      }
+    },
+    "Bingbot": {
+      "class": "classique",
+      "operator": "bing",
+      "requests": 31910,
+      "distinct_ips": 1038,
+      "status_families": {
+        "2": 24318,
+        "3": 2554,
+        "4": 5012,
+        "5": 26
+      },
+      "identity_requests": {
+        "verifie": 31843,
+        "usurpation-presumee": 67
+      },
+      "identity_addresses": {
+        "verifie": 1033,
+        "usurpation-presumee": 5
+      },
+      "requests_on_scanner_signature_paths": 22,
+      "distinct_address_blocks": 15,
+      "busiest_address_share_of_spoofed": {
+        "requests": 67,
+        "addresses": 5,
+        "busiest_share": 0.3731
+      }
+    },
+    "Bytespider": {
+      "class": "training",
+      "operator": "bytedance",
+      "requests": 4,
+      "distinct_ips": 1,
+      "status_families": {
+        "4": 3,
+        "3": 1
+      },
+      "identity_requests": {
+        "non-verifiable": 4
+      },
+      "identity_addresses": {
+        "non-verifiable": 1
+      },
+      "requests_on_scanner_signature_paths": 4,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": null
+    },
+    "CCBot": {
+      "class": "training",
+      "operator": "commoncrawl",
+      "requests": 72,
+      "distinct_ips": 6,
+      "status_families": {
+        "3": 35,
+        "4": 34,
+        "2": 3
+      },
+      "identity_requests": {
+        "non-verifiable": 72
+      },
+      "identity_addresses": {
+        "non-verifiable": 6
+      },
+      "requests_on_scanner_signature_paths": 25,
+      "distinct_address_blocks": 6,
+      "busiest_address_share_of_spoofed": null
+    },
+    "ChatGPT-User": {
+      "class": "user-triggered",
+      "operator": "openai",
+      "requests": 2794,
+      "distinct_ips": 396,
+      "status_families": {
+        "2": 2690,
+        "3": 49,
+        "4": 55
+      },
+      "identity_requests": {
+        "verifie": 1724,
+        "usurpation-presumee": 1070
+      },
+      "identity_addresses": {
+        "verifie": 189,
+        "usurpation-presumee": 207
+      },
+      "requests_on_scanner_signature_paths": 37,
+      "distinct_address_blocks": 43,
+      "busiest_address_share_of_spoofed": {
+        "requests": 1070,
+        "addresses": 207,
+        "busiest_share": 0.0234
+      }
+    },
+    "Claude-User": {
+      "class": "user-triggered",
+      "operator": "anthropic",
+      "requests": 68,
+      "distinct_ips": 4,
+      "status_families": {
+        "2": 57,
+        "4": 6,
+        "3": 5
+      },
+      "identity_requests": {
+        "verifie": 61,
+        "usurpation-presumee": 7
+      },
+      "identity_addresses": {
+        "verifie": 1,
+        "usurpation-presumee": 3
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": {
+        "requests": 7,
+        "addresses": 3,
+        "busiest_share": 0.5714
+      }
+    },
+    "ClaudeBot": {
+      "class": "training",
+      "operator": "anthropic",
+      "requests": 2883,
+      "distinct_ips": 45,
+      "status_families": {
+        "2": 2800,
+        "3": 43,
+        "4": 40
+      },
+      "identity_requests": {
+        "verifie": 2824,
+        "usurpation-presumee": 59
+      },
+      "identity_addresses": {
+        "verifie": 41,
+        "usurpation-presumee": 4
+      },
+      "requests_on_scanner_signature_paths": 21,
+      "distinct_address_blocks": 7,
+      "busiest_address_share_of_spoofed": {
+        "requests": 59,
+        "addresses": 4,
+        "busiest_share": 0.5424
+      }
+    },
+    "DuckAssistBot": {
+      "class": "user-triggered",
+      "operator": "duckduckgo",
+      "requests": 37,
+      "distinct_ips": 17,
+      "status_families": {
+        "2": 37
+      },
+      "identity_requests": {
+        "verifie": 37
+      },
+      "identity_addresses": {
+        "verifie": 17
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 17,
+      "busiest_address_share_of_spoofed": null
+    },
+    "DuckDuckBot": {
+      "class": "classique",
+      "operator": "duckduckgo",
+      "requests": 53,
+      "distinct_ips": 13,
+      "status_families": {
+        "2": 30,
+        "3": 10,
+        "4": 13
+      },
+      "identity_requests": {
+        "verifie": 29,
+        "usurpation-presumee": 24
+      },
+      "identity_addresses": {
+        "verifie": 11,
+        "usurpation-presumee": 2
+      },
+      "requests_on_scanner_signature_paths": 18,
+      "distinct_address_blocks": 13,
+      "busiest_address_share_of_spoofed": {
+        "requests": 24,
+        "addresses": 2,
+        "busiest_share": 0.9167
+      }
+    },
+    "GPTBot": {
+      "class": "training",
+      "operator": "openai",
+      "requests": 1925,
+      "distinct_ips": 16,
+      "status_families": {
+        "2": 1819,
+        "3": 56,
+        "4": 50
+      },
+      "identity_requests": {
+        "verifie": 1827,
+        "usurpation-presumee": 98
+      },
+      "identity_addresses": {
+        "verifie": 10,
+        "usurpation-presumee": 6
+      },
+      "requests_on_scanner_signature_paths": 41,
+      "distinct_address_blocks": 9,
+      "busiest_address_share_of_spoofed": {
+        "requests": 98,
+        "addresses": 6,
+        "busiest_share": 0.3163
+      }
+    },
+    "Google-InspectionTool": {
+      "class": "user-triggered",
+      "operator": "google",
+      "requests": 8,
+      "distinct_ips": 3,
+      "status_families": {
+        "3": 3,
+        "2": 5
+      },
+      "identity_requests": {
+        "usurpation-presumee": 8
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 3
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 3,
+      "busiest_address_share_of_spoofed": {
+        "requests": 8,
+        "addresses": 3,
+        "busiest_share": 0.375
+      }
+    },
+    "GoogleOther": {
+      "class": "non-classe",
+      "operator": "google",
+      "requests": 518,
+      "distinct_ips": 12,
+      "status_families": {
+        "2": 458,
+        "4": 43,
+        "3": 17
+      },
+      "identity_requests": {
+        "verifie": 482,
+        "usurpation-presumee": 36
+      },
+      "identity_addresses": {
+        "verifie": 11,
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 20,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": {
+        "requests": 36,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "Googlebot": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 59703,
+      "distinct_ips": 84,
+      "status_families": {
+        "2": 57237,
+        "4": 1298,
+        "3": 1021,
+        "5": 147
+      },
+      "identity_requests": {
+        "verifie": 59355,
+        "usurpation-presumee": 348
+      },
+      "identity_addresses": {
+        "verifie": 55,
+        "usurpation-presumee": 29
+      },
+      "requests_on_scanner_signature_paths": 15,
+      "distinct_address_blocks": 26,
+      "busiest_address_share_of_spoofed": {
+        "requests": 348,
+        "addresses": 29,
+        "busiest_share": 0.7155
+      }
+    },
+    "Googlebot-Image": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 6528,
+      "distinct_ips": 28,
+      "status_families": {
+        "2": 6480,
+        "4": 47,
+        "3": 1
+      },
+      "identity_requests": {
+        "verifie": 6528
+      },
+      "identity_addresses": {
+        "verifie": 28
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 5,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Googlebot-Video": {
+      "class": "classique",
+      "operator": "google",
+      "requests": 101,
+      "distinct_ips": 9,
+      "status_families": {
+        "4": 101
+      },
+      "identity_requests": {
+        "verifie": 101
+      },
+      "identity_addresses": {
+        "verifie": 9
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 2,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Meta-ExternalAgent": {
+      "class": "training",
+      "operator": "meta",
+      "requests": 47384,
+      "distinct_ips": 443,
+      "status_families": {
+        "2": 46382,
+        "4": 881,
+        "3": 110,
+        "5": 11
+      },
+      "identity_requests": {
+        "non-verifiable": 47384
+      },
+      "identity_addresses": {
+        "non-verifiable": 443
+      },
+      "requests_on_scanner_signature_paths": 4,
+      "distinct_address_blocks": 11,
+      "busiest_address_share_of_spoofed": null
+    },
+    "OAI-SearchBot": {
+      "class": "search-index",
+      "operator": "openai",
+      "requests": 1593,
+      "distinct_ips": 85,
+      "status_families": {
+        "2": 1422,
+        "4": 78,
+        "3": 93
+      },
+      "identity_requests": {
+        "verifie": 1503,
+        "usurpation-presumee": 90
+      },
+      "identity_addresses": {
+        "verifie": 80,
+        "usurpation-presumee": 5
+      },
+      "requests_on_scanner_signature_paths": 36,
+      "distinct_address_blocks": 14,
+      "busiest_address_share_of_spoofed": {
+        "requests": 90,
+        "addresses": 5,
+        "busiest_share": 0.3
+      }
+    },
+    "Perplexity-User": {
+      "class": "user-triggered",
+      "operator": "perplexity",
+      "requests": 9,
+      "distinct_ips": 1,
+      "status_families": {
+        "3": 4,
+        "4": 5
+      },
+      "identity_requests": {
+        "usurpation-presumee": 9
+      },
+      "identity_addresses": {
+        "usurpation-presumee": 1
+      },
+      "requests_on_scanner_signature_paths": 5,
+      "distinct_address_blocks": 1,
+      "busiest_address_share_of_spoofed": {
+        "requests": 9,
+        "addresses": 1,
+        "busiest_share": 1.0
+      }
+    },
+    "PerplexityBot": {
+      "class": "search-index",
+      "operator": "perplexity",
+      "requests": 295,
+      "distinct_ips": 16,
+      "status_families": {
+        "2": 201,
+        "3": 49,
+        "4": 45
+      },
+      "identity_requests": {
+        "verifie": 198,
+        "usurpation-presumee": 97
+      },
+      "identity_addresses": {
+        "verifie": 11,
+        "usurpation-presumee": 5
+      },
+      "requests_on_scanner_signature_paths": 39,
+      "distinct_address_blocks": 10,
+      "busiest_address_share_of_spoofed": {
+        "requests": 97,
+        "addresses": 5,
+        "busiest_share": 0.2887
+      }
+    },
+    "SemrushBot": {
+      "class": "non-classe",
+      "operator": null,
+      "requests": 8367,
+      "distinct_ips": 70,
+      "status_families": {
+        "2": 8252,
+        "4": 91,
+        "3": 20,
+        "5": 4
+      },
+      "identity_requests": {
+        "non-verifiable": 8367
+      },
+      "identity_addresses": {
+        "non-verifiable": 70
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 26,
+      "busiest_address_share_of_spoofed": null
+    },
+    "Storebot-Google": {
+      "class": "non-classe",
+      "operator": "google",
+      "requests": 105,
+      "distinct_ips": 25,
+      "status_families": {
+        "4": 1,
+        "2": 104
+      },
+      "identity_requests": {
+        "verifie": 105
+      },
+      "identity_addresses": {
+        "verifie": 25
+      },
+      "requests_on_scanner_signature_paths": 0,
+      "distinct_address_blocks": 4,
+      "busiest_address_share_of_spoofed": null
+    },
+    "YandexBot": {
+      "class": "classique",
+      "operator": "yandex",
+      "requests": 189,
+      "distinct_ips": 18,
+      "status_families": {
+        "2": 125,
+        "3": 36,
+        "4": 28
+      },
+      "identity_requests": {
+        "verifie": 127,
+        "usurpation-presumee": 62
+      },
+      "identity_addresses": {
+        "verifie": 13,
+        "usurpation-presumee": 5
+      },
+      "requests_on_scanner_signature_paths": 24,
+      "distinct_address_blocks": 6,
+      "busiest_address_share_of_spoofed": {
+        "requests": 62,
+        "addresses": 5,
+        "busiest_share": 0.5161
+      }
+    }
+  },
+  "identity_cycling": {
+    "addresses_claiming_two_or_more_operators": 6,
+    "addresses_with_any_claim": 4816,
+    "combinations": {
+      "Baiduspider + Bingbot + CCBot + ChatGPT-User + ClaudeBot + GPTBot + Googlebot + OAI-SearchBot + PerplexityBot + YandexBot": 3,
+      "Bytespider + CCBot + ChatGPT-User + ClaudeBot + GPTBot + Meta-ExternalAgent + OAI-SearchBot + Perplexity-User + PerplexityBot": 1,
+      "Applebot + Bingbot + CCBot + ChatGPT-User + DuckDuckBot + GPTBot + YandexBot": 1,
+      "Amazonbot + Applebot + Baiduspider + Bingbot + CCBot + ChatGPT-User + DuckDuckBot + GPTBot + GoogleOther + OAI-SearchBot + PerplexityBot + YandexBot": 1
+    }
+  },
+  "agentic_paths": {
+    "/.well-known/": {
+      "requests": 19,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "302": 2,
+        "404": 17
+      },
+      "by_class": {
+        "navigateur-presume": 13,
+        "non-classe": 6
+      },
+      "days_seen": 10,
+      "first": "2026-07-21T00:39:22+00:00",
+      "last": "2026-08-03T03:53:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/.well-known/": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 2,
+      "first": "2026-07-29T21:40:38+00:00",
+      "last": "2026-08-02T02:32:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known//.well-known/owlmailer.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:08+00:00",
+      "last": "2026-08-02T02:32:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known//checkbox.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        ""
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T08:31:20+00:00",
+      "last": "2026-07-28T08:31:20+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/991176.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:08+00:00",
+      "last": "2026-08-02T02:32:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/about.php": {
+      "requests": 16,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 16
+      },
+      "by_class": {
+        "navigateur-presume": 5,
+        "non-classe": 11
+      },
+      "days_seen": 10,
+      "first": "2026-07-23T20:01:07+00:00",
+      "last": "2026-08-03T03:53:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:52+00:00",
+      "last": "2026-07-24T23:16:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T00:16:51+00:00",
+      "last": "2026-08-03T03:53:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/0_dtnrkjfvojzpyqfazavwyrdc1osfzqpqhbtxjuqrk": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-23T15:09:47+00:00",
+      "last": "2026-07-23T15:09:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/1m9tnmkvpdplxfbf9-tjhfavazkfwhzrxb0sk03ptxq": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T07:17:30+00:00",
+      "last": "2026-07-31T07:17:32+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/1ni-vt9arc5zdpesbbtiwvxv1pwmdp8fhkdm1om3mta": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T13:54:46+00:00",
+      "last": "2026-07-27T13:54:47+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/2qw314lsrgcx9zg7w2jsmpk_qc8ew3znzhtkwkb27xi": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T05:32:10+00:00",
+      "last": "2026-08-03T05:32:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/39wbmvkktfx-ik2avtingkpc1ifk1tnzzjaar79bh5q": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T00:53:10+00:00",
+      "last": "2026-08-01T00:53:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/3jkmc16mmzxiztcx10lv6cq9s-l-grn9wsdjxsahrvm": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-25T00:53:40+00:00",
+      "last": "2026-07-25T00:53:41+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/5tacarvljudsuwrlghd2me28qpedw-zcta9qt50fias": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T15:15:10+00:00",
+      "last": "2026-07-30T15:15:11+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/6dxppcejzpaqpcdhcrkrzjbi-isyz1_xsijozcl04wg": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T04:24:10+00:00",
+      "last": "2026-07-29T04:24:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/72dah4dgu3o18n0jng6wvj2jaiitwen2r-4s5hnvjiy": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T15:16:31+00:00",
+      "last": "2026-07-28T15:16:32+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/7cjfs2wy3uzyupqbjurm-2tese62xoyhjzivbhxgf4k": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T07:13:38+00:00",
+      "last": "2026-07-27T07:13:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/7kzyyu_v-9ia8jssyn66xzlyllmfjqyo3movcgaeh58": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T03:21:40+00:00",
+      "last": "2026-07-21T03:21:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/8p6vxab_mkh-6-ubrzfbqdcrtqjdogjajky-iflm-h8": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T03:37:34+00:00",
+      "last": "2026-08-02T03:37:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/_etp8h8nexfbwujpsu5kdmovpmz0soybxge3jyf6lao": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-04T00:46:23+00:00",
+      "last": "2026-08-04T00:46:24+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/a7ikx-gysttebknixfyeygam1ptyovwze3pim5kd6ve": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T03:37:46+00:00",
+      "last": "2026-08-02T03:37:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/about.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T23:34:58+00:00",
+      "last": "2026-07-28T23:34:58+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/admin.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-24T07:28:33+00:00",
+      "last": "2026-07-25T18:37:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/404.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:46+00:00",
+      "last": "2026-07-27T14:09:46+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/bash.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:45+00:00",
+      "last": "2026-07-27T14:09:45+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/index.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:46+00:00",
+      "last": "2026-07-27T14:09:46+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/perl.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:44+00:00",
+      "last": "2026-07-27T14:09:44+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/py.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:45+00:00",
+      "last": "2026-07-27T14:09:46+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:46+00:00",
+      "last": "2026-07-27T14:09:46+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfacgiapi/404.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:44+00:00",
+      "last": "2026-07-27T14:09:44+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfacgiapi/bash.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:43+00:00",
+      "last": "2026-07-27T14:09:43+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfacgiapi/index.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:44+00:00",
+      "last": "2026-07-27T14:09:44+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfacgiapi/perl.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:42+00:00",
+      "last": "2026-07-27T14:09:43+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfacgiapi/py.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:43+00:00",
+      "last": "2026-07-27T14:09:44+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/alfacgiapi/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:44+00:00",
+      "last": "2026-07-27T14:09:44+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/b3gmglhpn_youxuwrtgxrt_wdo9ehbab0d4wby_stpk": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-25T15:16:56+00:00",
+      "last": "2026-07-25T15:16:59+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/block-supports/": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T00:16:51+00:00",
+      "last": "2026-08-03T03:53:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/c-5grt6_1gprn8jlwlbgwghbhvwt9p4a4ihyh34k7l0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-26T07:13:02+00:00",
+      "last": "2026-07-26T07:13:03+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/c3xid_lju3owgoiqes6eudiutobvpnlobs6u2af0s74": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T07:17:39+00:00",
+      "last": "2026-07-31T07:17:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/cdjkvtb3emmgaeginu_tpudx42aeoufacqyewrjcdpm": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T15:22:05+00:00",
+      "last": "2026-07-31T15:22:07+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/cdq6n3g-tszwqhsgxyse5qssswwobyhtyfv1uob4vu0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-26T07:12:52+00:00",
+      "last": "2026-07-26T07:12:53+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/ck8wrpiyle83pgwzmr9hwy5q1oaoc5rqey7aw0qmomq": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T14:43:49+00:00",
+      "last": "2026-07-29T14:43:49+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/cloud.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T22:43:01+00:00",
+      "last": "2026-07-30T22:43:01+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/content.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:08+00:00",
+      "last": "2026-08-02T02:32:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/cvexywylb5g-74fye00l8aow08ag9j2nmjynlqer7sa": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T15:15:20+00:00",
+      "last": "2026-07-30T15:15:21+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/cxxjmimthc9mq-she8gql4lyyjso5my1z6mtbyunbtm": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T06:43:52+00:00",
+      "last": "2026-07-30T06:43:53+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/d4uvhm-seccyurgjotqdo5o5kbqspi8aaz_o1l_bzm4": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:16:27+00:00",
+      "last": "2026-08-03T14:16:28+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/e5asva0qkyc0-wdjzozqm9fgm69mvofdfjx62oopm4q": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-26T13:29:46+00:00",
+      "last": "2026-07-26T13:29:47+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/efpmemvalhobnq3hi6lxweoqbn79xdxpbhjmmkpwciu": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-23T06:40:53+00:00",
+      "last": "2026-07-23T06:40:54+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/eqvxxit4bxb3smwhf9slsxpmxnh496xpwa7fjk0yu5i": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T06:43:43+00:00",
+      "last": "2026-07-30T06:43:45+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/eqztpleo6kcegkiplwmc7xdesc0w3qpyjekvfx4kq4g": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T00:53:23+00:00",
+      "last": "2026-08-01T00:53:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/fagmenlcifnqzy5fjlu1vtt7ajyi9tysdhd5edrvz78": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T07:13:46+00:00",
+      "last": "2026-07-27T07:13:47+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/fahqmfheexpmjacfx7cbovc2bspwvll09ouen3tbczo": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T15:13:11+00:00",
+      "last": "2026-07-21T15:13:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/fhcncnft_ga_muwhw9w_d9pslso71dwgqzrapfvvlfu": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T07:13:40+00:00",
+      "last": "2026-07-24T07:13:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/file": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:09+00:00",
+      "last": "2026-08-02T02:32:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/file.php": {
+      "requests": 6,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 6
+      },
+      "by_class": {
+        "navigateur-presume": 6
+      },
+      "days_seen": 5,
+      "first": "2026-07-27T01:14:54+00:00",
+      "last": "2026-08-02T15:30:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/flower.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:39+00:00",
+      "last": "2026-07-29T21:40:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/gkbbdiw4eswkiz_37jljy2rsyqsgn0vyv5roekbna9g": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T06:43:42+00:00",
+      "last": "2026-07-30T06:43:43+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/grsdiail_yus8ytqwyprrlymiypvlvkvou8bfz5tmgw": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T02:15:11+00:00",
+      "last": "2026-07-28T02:15:13+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/gtydxddaqezhvgj2l7lraym8zzplczpp3gq_fijzkau": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-22T05:09:26+00:00",
+      "last": "2026-07-22T05:09:28+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/h-zf7crxmuli-d8win4w21y5h9da-lhxiy6lnqwyzjq": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T05:32:10+00:00",
+      "last": "2026-08-03T05:32:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/h2svqovcslatkdaaa6hemtpgavwucvtn8gy63uwye4g": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-26T13:29:35+00:00",
+      "last": "2026-07-26T13:29:37+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/hcsjoudnpbeevfemvhkg0ic9-jtgpq-jpfjcole_bra": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T15:15:11+00:00",
+      "last": "2026-07-30T15:15:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/i9snidqcm8rgnpd7eygequqaptobvskzjmh3v9iwfe0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-25T00:53:56+00:00",
+      "last": "2026-07-25T00:53:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/im0kvu_qk11ugqncvytdvdzjrlhubgrc-zffttwicb0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T15:22:02+00:00",
+      "last": "2026-07-31T15:22:04+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/index.php": {
+      "requests": 5,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 5
+      },
+      "by_class": {
+        "navigateur-presume": 5
+      },
+      "days_seen": 5,
+      "first": "2026-07-24T00:17:24+00:00",
+      "last": "2026-08-01T01:06:28+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/ion7c-fj5sqf5q9jthkkl5fv75nnqfxy_6aujtpfogo": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T15:21:23+00:00",
+      "last": "2026-08-01T15:21:24+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/iprk96vcxmp_dzpcxkxdgpqai1yaz1vqbs0xkucu8ro": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T04:24:25+00:00",
+      "last": "2026-07-29T04:24:27+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/itmagtr0k_j_0avihgy2r5hboq7zzmxyncvenyvurko": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T02:15:11+00:00",
+      "last": "2026-07-28T02:15:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/jo8rgtz2e8wzqnb0psypvdjzm6wqytwuwpqtwdxcdfk": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T02:15:22+00:00",
+      "last": "2026-07-28T02:15:24+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/jr0qt10dyqfzj4dwjre7btkijsrhdxzlznhb7dkhpqi": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T15:16:18+00:00",
+      "last": "2026-07-28T15:16:19+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/kllo0risrsvqdvoygseikhnfpc0l8qwg2pxcpll8ata": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T15:06:08+00:00",
+      "last": "2026-08-02T15:06:10+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/kt6hpszpcutclxzvhgstrvqvdh6r8e6_x9b83aidfng": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-23T06:40:44+00:00",
+      "last": "2026-07-23T06:40:46+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/lbknukvmthxwzrsxrmlrhtpe-rtikw0ds76w--1h1sk": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T15:13:11+00:00",
+      "last": "2026-07-21T15:13:13+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/mpep8khypcy1foabv0_vghqhdfevrnkg7vxg6p1zmqc": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T03:21:32+00:00",
+      "last": "2026-07-21T03:21:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/muds3zyu2krqv06k5g6w5z_yddvcuhmex-r6t_h6ecs": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T07:17:30+00:00",
+      "last": "2026-07-31T07:17:32+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/muse.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T00:16:51+00:00",
+      "last": "2026-08-03T03:53:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/n4zziqgnvtf0ggekoi5z5yubr-t-ico7l81kqvew58a": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-23T15:09:37+00:00",
+      "last": "2026-07-23T15:09:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/nbdx9qdhwo1e1bhsklctx8_5trkg6jxokqbbvthhy3y": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-25T00:53:46+00:00",
+      "last": "2026-07-25T00:53:47+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/nv_r8lj27b7lzyxvt4kphip7d17xhv2zzmmhpfdzhk0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T07:13:31+00:00",
+      "last": "2026-07-24T07:13:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/odiphcztlenvg4jsqu9tzewl641yluzaiqniiqarga0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T15:13:19+00:00",
+      "last": "2026-07-21T15:13:21+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/qxs3ryumd6pxvypzjdil9sohq4yzvgfqjdjkscmrbqu": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-26T07:12:51+00:00",
+      "last": "2026-07-26T07:12:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/r1i1klg5u6ktwvjmsyrpgtbmiuuw463kb8oht7vwmi8": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-23T15:09:38+00:00",
+      "last": "2026-07-23T15:09:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/r2r-dpkj82bajhcuivavcq5iptou-qoiyr_hfpw9qoc": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:16:40+00:00",
+      "last": "2026-08-03T14:16:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/r5v0eonkqjb4qxchczftqetmgcn4zingo8kqm5ed65i": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T14:43:39+00:00",
+      "last": "2026-07-29T14:43:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/rhnnn1mgct2kredjj64xy6daqs5qozrllkf3m37y_78": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-22T05:09:35+00:00",
+      "last": "2026-07-22T05:09:37+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/rqn_bqpth4tbks8dug-y17kf63nsepyuaunoza3gfvc": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T13:36:31+00:00",
+      "last": "2026-07-24T13:36:32+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/s7tzft8wul1okf7geyl5mo2lqhuapjhr6kyqcmjayd8": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-25T15:16:48+00:00",
+      "last": "2026-07-25T15:16:50+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/signvr0l5dzav6hq0ogownwgw9iynjgcwugixkygqzw": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T15:22:14+00:00",
+      "last": "2026-07-31T15:22:15+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/sstoob98ntlyt6rv05_99ifhm0aq9_f3foosoj5vi6g": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T15:06:27+00:00",
+      "last": "2026-08-02T15:06:27+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/tl9o9q6ofyn9z7uejvrcdfypzplcqqfn5iex-ag605y": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T04:24:10+00:00",
+      "last": "2026-07-29T04:24:13+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/uvhxde-na73f5svpjjnmhgbblwaixspz6m8t7cimhi0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T15:16:20+00:00",
+      "last": "2026-07-28T15:16:21+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/v5vlfs5myj2qjyhsbpuio3ils0nymf1zpffkw2bwiw8": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-22T15:11:21+00:00",
+      "last": "2026-07-22T15:11:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/w_bv_aecwwuvxzxelyytiru_l4vqnbjyto9roef-ino": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-22T05:09:26+00:00",
+      "last": "2026-07-22T05:09:28+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/wav46icfsmezo6ultu0hxrqf9psmxmnwka14vbhbry4": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T13:36:23+00:00",
+      "last": "2026-07-24T13:36:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/wbuhwwnwt2xivjqltuaphlyqjphjbzraq_ojoq6j4s0": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T03:37:34+00:00",
+      "last": "2026-08-02T03:37:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/wqmcva5o1mie_xxnmbgq57dgbe7vitnfj451yyenlxy": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-04T00:46:18+00:00",
+      "last": "2026-08-04T00:46:19+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/x4wucev6ri9y77ayorc-fo4moz78k95k1xvdjr5g9fm": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T13:36:22+00:00",
+      "last": "2026-07-24T13:36:25+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/x6b-o0dngptq675atpbomjssraknn4gbinrx2zljduo": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T13:55:01+00:00",
+      "last": "2026-07-27T13:55:02+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xe-ghrnfm0k4_ou1pyzrjgaavt2yvo7mrk4o5jho8ec": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-23T06:40:43+00:00",
+      "last": "2026-07-23T06:40:44+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xleet.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:39+00:00",
+      "last": "2026-07-29T21:40:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xnibl2j9qqgrf3v6innekzsd2k_yvjq-xu2dbmzo3ku": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T03:21:32+00:00",
+      "last": "2026-07-21T03:21:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xpgoyusarlekkw0en0tbbqakor9v2wjijbujmlqfiqu": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T15:21:22+00:00",
+      "last": "2026-08-01T15:21:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xplxg_7h3aox5tmf0ni0xaqrpznhdaxyoz8ed23p6pq": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:16:30+00:00",
+      "last": "2026-08-03T14:16:32+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xr96_sfpucf7wkwux6ifpg7ibly9w3lph-ws100yvnc": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T14:43:36+00:00",
+      "last": "2026-07-29T14:43:38+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xrfp8f4n-heqd8_pgpgphjvmclxmyftvg86jfaoym5g": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-25T15:16:47+00:00",
+      "last": "2026-07-25T15:16:49+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/xyml8wtxurwid4bxh75q_hegz3opi1begz7uitz0rdy": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T07:13:54+00:00",
+      "last": "2026-07-27T07:13:54+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/y2ikmxplplzgwa6vl6_lj-89uweokhngsjqimzzz0uo": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T13:54:50+00:00",
+      "last": "2026-07-27T13:54:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/yayyugq84ke0gzwlolqwgi30jvkoo7e38zx2_osqdrg": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-22T15:11:29+00:00",
+      "last": "2026-07-22T15:11:31+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/yisjsi5rb8u8olnm5y-g_opbuqesg45xqbkmc-o2_ru": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T07:13:33+00:00",
+      "last": "2026-07-24T07:13:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/ykaf_9n-kn4eqcmifsls3epff67nkjgykqfj5kqofgq": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T05:32:20+00:00",
+      "last": "2026-08-03T05:32:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/yov8eg7ja0jqr9gh6x3_d50kbadpcwpibl5207v7r7k": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-04T00:46:32+00:00",
+      "last": "2026-08-04T00:46:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/z9ymvv3j2bk1wb3f8cmnnivxb0d88nkhlfkc7mb1vye": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T15:06:16+00:00",
+      "last": "2026-08-02T15:06:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/zd7cwaupvnifxweff1cgsp5om1-pizknsuhnigna-lo": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T00:53:10+00:00",
+      "last": "2026-08-01T00:53:12+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/zdosessbk8tmb7e3fpwbpisjgxerq33fnffxcm1nm-o": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T15:21:33+00:00",
+      "last": "2026-08-01T15:21:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/zhqalb-oeza6hn09mntqwts21stfj7eh4t8xuadcvss": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-22T15:11:21+00:00",
+      "last": "2026-07-22T15:11:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acme-challenge/znqefcimasimkymmquozf6tejvk_0daextdib9lbdnc": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)"
+      ],
+      "status_codes": {
+        "200": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-26T13:29:38+00:00",
+      "last": "2026-07-26T13:29:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/acp.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:22+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/admin.php": {
+      "requests": 3,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 3
+      },
+      "by_class": {
+        "navigateur-presume": 1,
+        "non-classe": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-25T12:50:09+00:00",
+      "last": "2026-07-28T23:34:57+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agent-card.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agent-skills/index.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:22+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agent.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/agents.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:22+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ai-catalog.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:22+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfa_data/alfacgiapi/404.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:42+00:00",
+      "last": "2026-07-27T14:09:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfa_data/alfacgiapi/bash.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:41+00:00",
+      "last": "2026-07-27T14:09:41+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfa_data/alfacgiapi/index.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:42+00:00",
+      "last": "2026-07-27T14:09:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfa_data/alfacgiapi/perl.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:41+00:00",
+      "last": "2026-07-27T14:09:41+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfa_data/alfacgiapi/py.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:42+00:00",
+      "last": "2026-07-27T14:09:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfa_data/alfacgiapi/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:42+00:00",
+      "last": "2026-07-27T14:09:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfacgiapi/404.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:40+00:00",
+      "last": "2026-07-27T14:09:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfacgiapi/bash.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:39+00:00",
+      "last": "2026-07-27T14:09:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfacgiapi/index.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:40+00:00",
+      "last": "2026-07-27T14:09:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfacgiapi/perl.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:39+00:00",
+      "last": "2026-07-27T14:09:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfacgiapi/py.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:40+00:00",
+      "last": "2026-07-27T14:09:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/alfacgiapi/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:40+00:00",
+      "last": "2026-07-27T14:09:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/api-catalog": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:22+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/apple-app-site-association": {
+      "requests": 27,
+      "distinct_uas": 4,
+      "uas_sample": [
+        "AASA-Bot/1.0.0",
+        "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.7871.186 Mobile Safari/537.36 (compatible; AdsBot-Google-Mobile; +http://www.google.com/mobile/adsbot.html)",
+        "curl/8.7.1",
+        "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
+      ],
+      "status_codes": {
+        "404": 27
+      },
+      "by_class": {
+        "non-classe": 27
+      },
+      "days_seen": 6,
+      "first": "2026-07-21T14:57:02+00:00",
+      "last": "2026-08-03T15:02:11+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/assetlinks.json": {
+      "requests": 125,
+      "distinct_uas": 5,
+      "uas_sample": [
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_6) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/53.0.2785.143 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64)AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.101 Safari/537.36",
+        "SamsungPass (Android; Samsung Electronics)",
+        "curl/8.7.1",
+        "okhttp/4.12.0"
+      ],
+      "status_codes": {
+        "404": 125
+      },
+      "by_class": {
+        "non-classe": 110,
+        "navigateur-presume": 15
+      },
+      "days_seen": 15,
+      "first": "2026-07-21T03:46:28+00:00",
+      "last": "2026-08-04T07:46:09+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/autoconfig/mail/config-v1.1.xml": {
+      "requests": 3,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (academic email-config research scan; +https://sites.google.com/view/jaehwanpark/research-website)",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 3
+      },
+      "by_class": {
+        "non-classe": 1,
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-24T23:16:53+00:00",
+      "last": "2026-08-03T06:14:30+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/autoload_classmap.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:38+00:00",
+      "last": "2026-07-29T21:40:38+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/bdkr28_61cohkhh.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T00:16:51+00:00",
+      "last": "2026-08-03T03:53:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/brave-rewards-verification.txt": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:53+00:00",
+      "last": "2026-07-24T23:16:53+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/caches.php": {
+      "requests": 4,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "navigateur-presume": 4
+      },
+      "days_seen": 3,
+      "first": "2026-07-24T07:28:26+00:00",
+      "last": "2026-08-02T02:32:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/caldav": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:33+00:00",
+      "last": "2026-07-24T23:19:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/carddav": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:33+00:00",
+      "last": "2026-07-24T23:19:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/change-password": {
+      "requests": 25,
+      "distinct_uas": 6,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/8625.1.22.10.3 CFNetwork/3890.100.1 Darwin/27.0.0",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/8625.1.24.10.1 CFNetwork/3892.100.1 Darwin/27.0.0",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 25
+      },
+      "by_class": {
+        "non-classe": 22,
+        "navigateur-presume": 3
+      },
+      "days_seen": 13,
+      "first": "2026-07-22T14:00:10+00:00",
+      "last": "2026-08-04T08:14:00+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/class-wp-http-client.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T00:16:52+00:00",
+      "last": "2026-08-03T03:53:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/classwithtostring.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T23:34:50+00:00",
+      "last": "2026-07-28T23:34:50+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/core": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:33+00:00",
+      "last": "2026-07-24T23:19:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/db-status.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-26T10:05:56+00:00",
+      "last": "2026-07-29T14:26:09+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/discord": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:53+00:00",
+      "last": "2026-07-24T23:16:53+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/dnt-policy.txt": {
+      "requests": 16,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (compatible; EFF DNT policy checker +https://www.eff.org/dnt-policy) for questions or concerns email dnt-policy at eff.org",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 16
+      },
+      "by_class": {
+        "navigateur-presume": 15,
+        "non-classe": 1
+      },
+      "days_seen": 15,
+      "first": "2026-07-21T01:38:42+00:00",
+      "last": "2026-08-04T01:30:38+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/elp.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:09+00:00",
+      "last": "2026-08-02T02:32:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/est": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:33+00:00",
+      "last": "2026-07-24T23:19:33+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/file.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T23:34:58+00:00",
+      "last": "2026-07-28T23:34:58+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/file.php/": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-24T07:28:33+00:00",
+      "last": "2026-07-25T18:37:58+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/flower.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:38+00:00",
+      "last": "2026-07-29T21:40:38+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/gecko-litespeed.php": {
+      "requests": 12,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 12
+      },
+      "by_class": {
+        "navigateur-presume": 12
+      },
+      "days_seen": 9,
+      "first": "2026-07-21T00:39:03+00:00",
+      "last": "2026-08-03T03:53:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/hoba": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:34+00:00",
+      "last": "2026-07-24T23:19:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/host-meta": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:51+00:00",
+      "last": "2026-07-24T23:16:51+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/host-meta.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:51+00:00",
+      "last": "2026-07-24T23:16:51+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/hosting-provider": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-21T17:00:08+00:00",
+      "last": "2026-07-22T18:07:04+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/http-message-signatures-directory": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:22+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/index.php": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 3
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 2,
+      "first": "2026-07-21T00:39:05+00:00",
+      "last": "2026-08-03T03:53:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/jwks.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:49+00:00",
+      "last": "2026-07-24T23:16:49+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/keybase.txt": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:35+00:00",
+      "last": "2026-07-24T23:19:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/matrix": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:52+00:00",
+      "last": "2026-07-24T23:16:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/matrix/client": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:35+00:00",
+      "last": "2026-07-24T23:19:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/matrix/server": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:35+00:00",
+      "last": "2026-07-24T23:19:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp-server.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mcp/server-card.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/min.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:09+00:00",
+      "last": "2026-08-02T02:32:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/mta-sts.txt": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:53+00:00",
+      "last": "2026-07-24T23:16:53+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ni/": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:32+00:00",
+      "last": "2026-07-24T23:19:32+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/nodeinfo": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:51+00:00",
+      "last": "2026-07-24T23:16:51+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/oauth-authorization-server": {
+      "requests": 2,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-24T23:16:50+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/oauth-protected-resource": {
+      "requests": 4,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "mcp-census/prm-spray/1.0"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 3
+      },
+      "by_class": {
+        "non-classe": 4
+      },
+      "days_seen": 2,
+      "first": "2026-07-31T01:26:33+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/oauth-protected-resource/api/mcp": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "mcp-census/prm-spray/1.0"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T01:26:34+00:00",
+      "last": "2026-07-31T01:26:42+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/oauth-protected-resource/mcp": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "mcp-census/prm-spray/1.0"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 3
+      },
+      "days_seen": 1,
+      "first": "2026-07-31T01:26:34+00:00",
+      "last": "2026-07-31T01:26:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/openid-configuration": {
+      "requests": 461,
+      "distinct_uas": 5,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (compatible; IAM-Research-Bot/1.0; +https://iam-research.fgribreau.com; rust@fgribreau.com)",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 460
+      },
+      "by_class": {
+        "non-classe": 155,
+        "navigateur-presume": 306
+      },
+      "days_seen": 5,
+      "first": "2026-07-24T17:04:49+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/passkey-endpoints": {
+      "requests": 429,
+      "distinct_uas": 18,
+      "uas_sample": [
+        "Passwords/8622.1.22.10.11 CFNetwork/3860.100.1 Darwin/25.0.0",
+        "Passwords/8622.1.22.10.9 CFNetwork/3860.100.1 Darwin/25.0.0",
+        "Passwords/8622.2.11.10.8 CFNetwork/3860.200.71 Darwin/25.1.0",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/21624.1.16.11.4 CFNetwork/3860.500.112 Darwin/25.4.0",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/21624.2.5.11.4 CFNetwork/3860.600.21 Darwin/25.5.0",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/21624.2.5.11.8 CFNetwork/3860.600.21 Darwin/25.5.0"
+      ],
+      "status_codes": {
+        "404": 428,
+        "499": 1
+      },
+      "by_class": {
+        "non-classe": 429
+      },
+      "days_seen": 15,
+      "first": "2026-07-21T02:58:14+00:00",
+      "last": "2026-08-04T08:46:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation": {
+      "requests": 2,
+      "distinct_uas": 2,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "non-classe": 1,
+        "navigateur-presume": 1
+      },
+      "days_seen": 2,
+      "first": "2026-07-21T21:13:06+00:00",
+      "last": "2026-07-24T23:16:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/about.php": {
+      "requests": 4,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 4
+      },
+      "by_class": {
+        "navigateur-presume": 4
+      },
+      "days_seen": 4,
+      "first": "2026-07-24T07:28:29+00:00",
+      "last": "2026-07-30T22:43:00+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/admin.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-21T00:39:16+00:00",
+      "last": "2026-07-21T00:39:16+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/404.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:50+00:00",
+      "last": "2026-07-27T14:09:50+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/bash.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:49+00:00",
+      "last": "2026-07-27T14:09:49+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/index.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:50+00:00",
+      "last": "2026-07-27T14:09:50+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/perl.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:48+00:00",
+      "last": "2026-07-27T14:09:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/py.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:49+00:00",
+      "last": "2026-07-27T14:09:49+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:50+00:00",
+      "last": "2026-07-27T14:09:50+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfacgiapi/404.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:48+00:00",
+      "last": "2026-07-27T14:09:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfacgiapi/bash.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:47+00:00",
+      "last": "2026-07-27T14:09:47+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfacgiapi/index.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:48+00:00",
+      "last": "2026-07-27T14:09:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfacgiapi/perl.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:46+00:00",
+      "last": "2026-07-27T14:09:47+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfacgiapi/py.alfa": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:47+00:00",
+      "last": "2026-07-27T14:09:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/alfacgiapi/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 11; Redmi Note 9 Pro Build/RKQ1.200826.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/90.0.4430.210 Mobile Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:09:48+00:00",
+      "last": "2026-07-27T14:09:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/autoload_classmap.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:39+00:00",
+      "last": "2026-07-29T21:40:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/classwithtostring.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:09+00:00",
+      "last": "2026-08-02T02:32:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/cloud.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T22:43:01+00:00",
+      "last": "2026-07-30T22:43:01+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/configkzu/jump/0-woodhous/ven-c/ven-us/0-upstartd/": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:40+00:00",
+      "last": "2026-07-29T21:40:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/flower.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:40+00:00",
+      "last": "2026-07-29T21:40:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/index.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-21T00:39:07+00:00",
+      "last": "2026-07-28T23:34:58+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/mariju.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:09+00:00",
+      "last": "2026-08-02T02:32:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/min.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-02T00:40:09+00:00",
+      "last": "2026-08-02T02:32:18+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/sx.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-01T00:48:50+00:00",
+      "last": "2026-08-01T00:48:50+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/wp-signup.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozlila/5.0 (Linux; Android 7.0; SM-G892A Bulid/NRD90M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.107 Moblie Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:11:17+00:00",
+      "last": "2026-07-27T14:11:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/xleet.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:40+00:00",
+      "last": "2026-07-29T21:40:40+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/pki-validation/xmrlpc.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 2,
+      "first": "2026-07-24T07:28:27+00:00",
+      "last": "2026-07-25T18:37:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/radio.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T18:53:39+00:00",
+      "last": "2026-08-03T18:53:39+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/reload-config": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:34+00:00",
+      "last": "2026-07-24T23:19:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200": {
+      "requests": 26,
+      "distinct_uas": 5,
+      "uas_sample": [
+        "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Mobile Safari/537.36",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36",
+        "Safari/19618.3.11.11.5 CFNetwork/1498.700.2 Darwin/23.6.0",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/8625.1.22.10.3 CFNetwork/3890.100.1 Darwin/27.0.0",
+        "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/8625.1.24.10.1 CFNetwork/3892.100.1 Darwin/27.0.0"
+      ],
+      "status_codes": {
+        "404": 26
+      },
+      "by_class": {
+        "non-classe": 23,
+        "navigateur-presume": 3
+      },
+      "days_seen": 13,
+      "first": "2026-07-22T08:02:15+00:00",
+      "last": "2026-08-04T08:13:59+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/robots.txt": {
+      "requests": 3,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1,
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 3
+      },
+      "days_seen": 2,
+      "first": "2026-07-25T13:35:40+00:00",
+      "last": "2026-08-01T17:31:55+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/security.txt": {
+      "requests": 68,
+      "distinct_uas": 20,
+      "uas_sample": [
+        "",
+        "${SECURITYTXT_UA:-securitytxt-research-crawler/1.0 (+RFC 9116 adoption measurement; contact: tobias.gattermayer@sit.fraunhofer.de)}",
+        "DNSCrawler/1.0 (+https://crawler.example/about)",
+        "FraunhoferSIT-SecurityTxtResearch/1.0 (RFC 9116 adoption study; Fraunhofer Institute for Secure Information Technology SIT; contact: tobias.gattermayer@sit.fraunhofer.de)",
+        "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "200": 1,
+        "301": 1,
+        "302": 13,
+        "404": 52,
+        "499": 1
+      },
+      "by_class": {
+        "non-classe": 14,
+        "navigateur-presume": 50,
+        "classique": 2,
+        "search-index": 2
+      },
+      "days_seen": 15,
+      "first": "2026-07-21T03:34:41+00:00",
+      "last": "2026-08-04T04:50:45+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/security.txt/": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4 240.111 Safari/537.36"
+      ],
+      "status_codes": {
+        "302": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-30T04:51:14+00:00",
+      "last": "2026-07-30T04:51:14+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/time": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:34+00:00",
+      "last": "2026-07-24T23:19:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/timezone": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:34+00:00",
+      "last": "2026-07-24T23:19:34+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/traffic-advice": {
+      "requests": 393,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Chrome Privacy Preserving Prefetch Proxy"
+      ],
+      "status_codes": {
+        "404": 393
+      },
+      "by_class": {
+        "non-classe": 393
+      },
+      "days_seen": 15,
+      "first": "2026-07-21T00:23:15+00:00",
+      "last": "2026-08-04T08:18:52+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ucp": {
+      "requests": 16,
+      "distinct_uas": 3,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+        "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)"
+      ],
+      "status_codes": {
+        "404": 15,
+        "503": 1
+      },
+      "by_class": {
+        "non-classe": 15,
+        "navigateur-presume": 1
+      },
+      "days_seen": 10,
+      "first": "2026-07-24T01:02:10+00:00",
+      "last": "2026-08-04T01:06:48+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/void": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:19:35+00:00",
+      "last": "2026-07-24T23:19:35+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/webfinger": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "curl/8.7.1"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-24T23:16:51+00:00",
+      "last": "2026-07-24T23:16:51+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/webmcp": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": true
+    },
+    "/.well-known/webmcp.json": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "non-classe": 1
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T14:26:23+00:00",
+      "last": "2026-08-03T14:26:23+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/wp-login.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-28T23:35:00+00:00",
+      "last": "2026-07-28T23:35:00+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/wp-signup.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozlila/5.0 (Linux; Android 7.0; SM-G892A Bulid/NRD90M; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/60.0.3112.107 Moblie Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-07-27T14:11:17+00:00",
+      "last": "2026-07-27T14:11:17+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/ws.php": {
+      "requests": 2,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 2
+      },
+      "by_class": {
+        "navigateur-presume": 2
+      },
+      "days_seen": 1,
+      "first": "2026-08-03T00:16:52+00:00",
+      "last": "2026-08-03T03:53:36+00:00",
+      "in_reference_list": false
+    },
+    "/.well-known/xleet.php": {
+      "requests": 1,
+      "distinct_uas": 1,
+      "uas_sample": [
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+      ],
+      "status_codes": {
+        "404": 1
+      },
+      "by_class": {
+        "navigateur-presume": 1
+      },
+      "days_seen": 1,
+      "first": "2026-07-29T21:40:39+00:00",
+      "last": "2026-07-29T21:40:39+00:00",
+      "in_reference_list": false
+    },
+    "/llms.txt": {
+      "requests": 14,
+      "distinct_uas": 7,
+      "uas_sample": [
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "LLMS-Txt-Scanner/1.0 (Research)",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko; compatible; BuiltWith/1.4; rb.gy/xprgqj) Chrome/124.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/86.0.4 240.111 Safari/537.36",
+        "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
+        "Mozilla/5.0 (iPhone; CPU iPhone OS 6_0 like Mac OS X) AppleWebKit/536.26 (KHTML, like Gecko) Version/6.0 Mobile/10A5376e Safari/8536.25 (compatible; SiteAuditBot/0.97; +http://www.semrush.com/bot.html)"
+      ],
+      "status_codes": {
+        "302": 2,
+        "404": 12
+      },
+      "by_class": {
+        "non-classe": 6,
+        "navigateur-presume": 8
+      },
+      "days_seen": 10,
+      "first": "2026-07-22T18:36:59+00:00",
+      "last": "2026-08-03T14:26:22+00:00",
+      "in_reference_list": true
+    },
+    "/robots.txt": {
+      "requests": 5289,
+      "distinct_uas": 118,
+      "uas_sample": [
+        "",
+        "AgentRadar-Research/1.0 (BCG Henderson Institute; agentic-web-research)",
+        "Claude-User (claude-code/2.1.220; +https://support.anthropic.com/)",
+        "DuckAssistBot/1.2; (+http://duckduckgo.com/duckassistbot.html)",
+        "ExaSearchBot",
+        "Go-http-client/1.1"
+      ],
+      "status_codes": {
+        "200": 5017,
+        "204": 5,
+        "301": 2,
+        "302": 242,
+        "400": 3,
+        "404": 15,
+        "499": 4,
+        "503": 1
+      },
+      "by_class": {
+        "classique": 2936,
+        "training": 282,
+        "non-classe": 1549,
+        "search-index": 220,
+        "user-triggered": 34,
+        "navigateur-presume": 268
+      },
+      "days_seen": 15,
+      "first": "2026-07-21T00:00:05+00:00",
+      "last": "2026-08-04T08:45:11+00:00",
+      "in_reference_list": true
+    },
+    "/sitemap.xml": {
+      "requests": 58,
+      "distinct_uas": 19,
+      "uas_sample": [
+        "",
+        "Claude-User (claude-code/2.1.220; +https://support.anthropic.com/)",
+        "Go-http-client/1.1",
+        "Mozilla/5.0",
+        "Mozilla/5.0 (Linux; Android 14; SM-G998B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36",
+        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Edg/120.0.0.0"
+      ],
+      "status_codes": {
+        "302": 18,
+        "404": 40
+      },
+      "by_class": {
+        "non-classe": 18,
+        "training": 10,
+        "navigateur-presume": 28,
+        "search-index": 1,
+        "user-triggered": 1
+      },
+      "days_seen": 13,
+      "first": "2026-07-21T01:09:23+00:00",
+      "last": "2026-08-03T22:17:21+00:00",
+      "in_reference_list": true
+    }
+  },
+  "agentic_paths_never_requested": [
+    "/.well-known/agent-skills",
+    "/.well-known/ai-plugin.json",
+    "/.well-known/mcp",
+    "/ai.txt",
+    "/llms-full.txt"
+  ],
+  "wellknown_discovered": {
+    "/.well-known/openid-configuration": 461,
+    "/.well-known/passkey-endpoints": 429,
+    "/.well-known/traffic-advice": 393,
+    "/.well-known/assetlinks.json": 125,
+    "/.well-known/security.txt": 68,
+    "/.well-known/apple-app-site-association": 27,
+    "/.well-known/resource-that-should-not-exist-whose-status-code-should-not-be-200": 26,
+    "/.well-known/change-password": 25,
+    "/.well-known/": 19,
+    "/.well-known/about.php": 16,
+    "/.well-known/dnt-policy.txt": 16,
+    "/.well-known/ucp": 16,
+    "/.well-known/gecko-litespeed.php": 12,
+    "/.well-known/acme-challenge/file.php": 6,
+    "/.well-known/acme-challenge/index.php": 5,
+    "/.well-known/caches.php": 4,
+    "/.well-known/oauth-protected-resource": 4,
+    "/.well-known/pki-validation/about.php": 4,
+    "/.well-known/.well-known/": 3,
+    "/.well-known/acme-challenge/wbuhwwnwt2xivjqltuaphlyqjphjbzraq_ojoq6j4s0": 3,
+    "/.well-known/acme-challenge/8p6vxab_mkh-6-ubrzfbqdcrtqjdogjajky-iflm-h8": 3,
+    "/.well-known/acme-challenge/a7ikx-gysttebknixfyeygam1ptyovwze3pim5kd6ve": 3,
+    "/.well-known/acme-challenge/kllo0risrsvqdvoygseikhnfpc0l8qwg2pxcpll8ata": 3,
+    "/.well-known/acme-challenge/z9ymvv3j2bk1wb3f8cmnnivxb0d88nkhlfkc7mb1vye": 3,
+    "/.well-known/acme-challenge/sstoob98ntlyt6rv05_99ifhm0aq9_f3foosoj5vi6g": 3,
+    "/.well-known/acme-challenge/39wbmvkktfx-ik2avtingkpc1ifk1tnzzjaar79bh5q": 3,
+    "/.well-known/acme-challenge/zd7cwaupvnifxweff1cgsp5om1-pizknsuhnigna-lo": 3,
+    "/.well-known/acme-challenge/eqztpleo6kcegkiplwmc7xdesc0w3qpyjekvfx4kq4g": 3,
+    "/.well-known/acme-challenge/xpgoyusarlekkw0en0tbbqakor9v2wjijbujmlqfiqu": 3,
+    "/.well-known/acme-challenge/ion7c-fj5sqf5q9jthkkl5fv75nnqfxy_6aujtpfogo": 3,
+    "/.well-known/acme-challenge/zdosessbk8tmb7e3fpwbpisjgxerq33fnffxcm1nm-o": 3,
+    "/.well-known/robots.txt": 3,
+    "/.well-known/oauth-protected-resource/mcp": 3,
+    "/.well-known/oauth-protected-resource/api/mcp": 3,
+    "/.well-known/acme-challenge/1m9tnmkvpdplxfbf9-tjhfavazkfwhzrxb0sk03ptxq": 3,
+    "/.well-known/acme-challenge/muds3zyu2krqv06k5g6w5z_yddvcuhmex-r6t_h6ecs": 3,
+    "/.well-known/acme-challenge/c3xid_lju3owgoiqes6eudiutobvpnlobs6u2af0s74": 3,
+    "/.well-known/acme-challenge/im0kvu_qk11ugqncvytdvdzjrlhubgrc-zffttwicb0": 3,
+    "/.well-known/acme-challenge/cdjkvtb3emmgaeginu_tpudx42aeoufacqyewrjcdpm": 3,
+    "/.well-known/acme-challenge/gkbbdiw4eswkiz_37jljy2rsyqsgn0vyv5roekbna9g": 3,
+    "/.well-known/acme-challenge/eqvxxit4bxb3smwhf9slsxpmxnh496xpwa7fjk0yu5i": 3,
+    "/.well-known/acme-challenge/cxxjmimthc9mq-she8gql4lyyjso5my1z6mtbyunbtm": 3,
+    "/.well-known/acme-challenge/5tacarvljudsuwrlghd2me28qpedw-zcta9qt50fias": 3,
+    "/.well-known/acme-challenge/hcsjoudnpbeevfemvhkg0ic9-jtgpq-jpfjcole_bra": 3,
+    "/.well-known/acme-challenge/cvexywylb5g-74fye00l8aow08ag9j2nmjynlqer7sa": 3,
+    "/.well-known/acme-challenge/6dxppcejzpaqpcdhcrkrzjbi-isyz1_xsijozcl04wg": 3,
+    "/.well-known/acme-challenge/tl9o9q6ofyn9z7uejvrcdfypzplcqqfn5iex-ag605y": 3,
+    "/.well-known/acme-challenge/iprk96vcxmp_dzpcxkxdgpqai1yaz1vqbs0xkucu8ro": 3,
+    "/.well-known/acme-challenge/xr96_sfpucf7wkwux6ifpg7ibly9w3lph-ws100yvnc": 3,
+    "/.well-known/acme-challenge/r5v0eonkqjb4qxchczftqetmgcn4zingo8kqm5ed65i": 3,
+    "/.well-known/acme-challenge/ck8wrpiyle83pgwzmr9hwy5q1oaoc5rqey7aw0qmomq": 3,
+    "/.well-known/acme-challenge/itmagtr0k_j_0avihgy2r5hboq7zzmxyncvenyvurko": 3,
+    "/.well-known/acme-challenge/grsdiail_yus8ytqwyprrlymiypvlvkvou8bfz5tmgw": 3,
+    "/.well-known/acme-challenge/jo8rgtz2e8wzqnb0psypvdjzm6wqytwuwpqtwdxcdfk": 3,
+    "/.well-known/acme-challenge/jr0qt10dyqfzj4dwjre7btkijsrhdxzlznhb7dkhpqi": 3,
+    "/.well-known/acme-challenge/uvhxde-na73f5svpjjnmhgbblwaixspz6m8t7cimhi0": 3,
+    "/.well-known/acme-challenge/72dah4dgu3o18n0jng6wvj2jaiitwen2r-4s5hnvjiy": 3,
+    "/.well-known/admin.php": 3,
+    "/.well-known/acme-challenge/7cjfs2wy3uzyupqbjurm-2tese62xoyhjzivbhxgf4k": 3,
+    "/.well-known/acme-challenge/fagmenlcifnqzy5fjlu1vtt7ajyi9tysdhd5edrvz78": 3,
+    "/.well-known/acme-challenge/xyml8wtxurwid4bxh75q_hegz3opi1begz7uitz0rdy": 3,
+    "/.well-known/acme-challenge/1ni-vt9arc5zdpesbbtiwvxv1pwmdp8fhkdm1om3mta": 3,
+    "/.well-known/acme-challenge/y2ikmxplplzgwa6vl6_lj-89uweokhngsjqimzzz0uo": 3,
+    "/.well-known/acme-challenge/x6b-o0dngptq675atpbomjssraknn4gbinrx2zljduo": 3,
+    "/.well-known/acme-challenge/qxs3ryumd6pxvypzjdil9sohq4yzvgfqjdjkscmrbqu": 3,
+    "/.well-known/acme-challenge/cdq6n3g-tszwqhsgxyse5qssswwobyhtyfv1uob4vu0": 3,
+    "/.well-known/acme-challenge/c-5grt6_1gprn8jlwlbgwghbhvwt9p4a4ihyh34k7l0": 3,
+    "/.well-known/acme-challenge/h2svqovcslatkdaaa6hemtpgavwucvtn8gy63uwye4g": 3,
+    "/.well-known/acme-challenge/znqefcimasimkymmquozf6tejvk_0daextdib9lbdnc": 3,
+    "/.well-known/acme-challenge/e5asva0qkyc0-wdjzozqm9fgm69mvofdfjx62oopm4q": 3,
+    "/.well-known/acme-challenge/3jkmc16mmzxiztcx10lv6cq9s-l-grn9wsdjxsahrvm": 3,
+    "/.well-known/acme-challenge/nbdx9qdhwo1e1bhsklctx8_5trkg6jxokqbbvthhy3y": 3,
+    "/.well-known/acme-challenge/i9snidqcm8rgnpd7eygequqaptobvskzjmh3v9iwfe0": 3,
+    "/.well-known/acme-challenge/xrfp8f4n-heqd8_pgpgphjvmclxmyftvg86jfaoym5g": 3,
+    "/.well-known/acme-challenge/s7tzft8wul1okf7geyl5mo2lqhuapjhr6kyqcmjayd8": 3,
+    "/.well-known/acme-challenge/b3gmglhpn_youxuwrtgxrt_wdo9ehbab0d4wby_stpk": 3,
+    "/.well-known/acme-challenge/nv_r8lj27b7lzyxvt4kphip7d17xhv2zzmmhpfdzhk0": 3,
+    "/.well-known/acme-challenge/yisjsi5rb8u8olnm5y-g_opbuqesg45xqbkmc-o2_ru": 3,
+    "/.well-known/acme-challenge/fhcncnft_ga_muwhw9w_d9pslso71dwgqzrapfvvlfu": 3,
+    "/.well-known/acme-challenge/x4wucev6ri9y77ayorc-fo4moz78k95k1xvdjr5g9fm": 3,
+    "/.well-known/acme-challenge/wav46icfsmezo6ultu0hxrqf9psmxmnwka14vbhbry4": 3,
+    "/.well-known/acme-challenge/rqn_bqpth4tbks8dug-y17kf63nsepyuaunoza3gfvc": 3,
+    "/.well-known/autoconfig/mail/config-v1.1.xml": 3,
+    "/.well-known/acme-challenge/xe-ghrnfm0k4_ou1pyzrjgaavt2yvo7mrk4o5jho8ec": 3,
+    "/.well-known/acme-challenge/kt6hpszpcutclxzvhgstrvqvdh6r8e6_x9b83aidfng": 3,
+    "/.well-known/acme-challenge/efpmemvalhobnq3hi6lxweoqbn79xdxpbhjmmkpwciu": 3,
+    "/.well-known/acme-challenge/n4zziqgnvtf0ggekoi5z5yubr-t-ico7l81kqvew58a": 3,
+    "/.well-known/acme-challenge/r1i1klg5u6ktwvjmsyrpgtbmiuuw463kb8oht7vwmi8": 3,
+    "/.well-known/acme-challenge/0_dtnrkjfvojzpyqfazavwyrdc1osfzqpqhbtxjuqrk": 3,
+    "/.well-known/acme-challenge/w_bv_aecwwuvxzxelyytiru_l4vqnbjyto9roef-ino": 3,
+    "/.well-known/acme-challenge/gtydxddaqezhvgj2l7lraym8zzplczpp3gq_fijzkau": 3,
+    "/.well-known/acme-challenge/rhnnn1mgct2kredjj64xy6daqs5qozrllkf3m37y_78": 3,
+    "/.well-known/acme-challenge/zhqalb-oeza6hn09mntqwts21stfj7eh4t8xuadcvss": 3,
+    "/.well-known/acme-challenge/v5vlfs5myj2qjyhsbpuio3ils0nymf1zpffkw2bwiw8": 3,
+    "/.well-known/acme-challenge/yayyugq84ke0gzwlolqwgi30jvkoo7e38zx2_osqdrg": 3,
+    "/.well-known/index.php": 3,
+    "/.well-known/acme-challenge/mpep8khypcy1foabv0_vghqhdfevrnkg7vxg6p1zmqc": 3,
+    "/.well-known/acme-challenge/xnibl2j9qqgrf3v6innekzsd2k_yvjq-xu2dbmzo3ku": 3,
+    "/.well-known/acme-challenge/7kzyyu_v-9ia8jssyn66xzlyllmfjqyo3movcgaeh58": 3,
+    "/.well-known/acme-challenge/fahqmfheexpmjacfx7cbovc2bspwvll09ouen3tbczo": 3,
+    "/.well-known/acme-challenge/lbknukvmthxwzrsxrmlrhtpe-rtikw0ds76w--1h1sk": 3,
+    "/.well-known/acme-challenge/odiphcztlenvg4jsqu9tzewl641yluzaiqniiqarga0": 3,
+    "/.well-known/acme-challenge/h-zf7crxmuli-d8win4w21y5h9da-lhxiy6lnqwyzjq": 3,
+    "/.well-known/acme-challenge/2qw314lsrgcx9zg7w2jsmpk_qc8ew3znzhtkwkb27xi": 3,
+    "/.well-known/acme-challenge/ykaf_9n-kn4eqcmifsls3epff67nkjgykqfj5kqofgq": 3,
+    "/.well-known/acme-challenge/d4uvhm-seccyurgjotqdo5o5kbqspi8aaz_o1l_bzm4": 3,
+    "/.well-known/acme-challenge/xplxg_7h3aox5tmf0ni0xaqrpznhdaxyoz8ed23p6pq": 3,
+    "/.well-known/acme-challenge/r2r-dpkj82bajhcuivavcq5iptou-qoiyr_hfpw9qoc": 3,
+    "/.well-known/acme-challenge/wqmcva5o1mie_xxnmbgq57dgbe7vitnfj451yyenlxy": 3,
+    "/.well-known/acme-challenge/_etp8h8nexfbwujpsu5kdmovpmz0soybxge3jyf6lao": 3,
+    "/.well-known/acme-challenge/yov8eg7ja0jqr9gh6x3_d50kbadpcwpibl5207v7r7k": 3,
+    "/.well-known//.well-known/owlmailer.php": 2,
+    "/.well-known/991176.php": 2,
+    "/.well-known/acme-challenge/content.php": 2,
+    "/.well-known/acme-challenge/file": 2,
+    "/.well-known/elp.php": 2,
+    "/.well-known/min.php": 2,
+    "/.well-known/pki-validation/classwithtostring.php": 2,
+    "/.well-known/pki-validation/mariju.php": 2,
+    "/.well-known/pki-validation/min.php": 2,
+    "/.well-known/acme-challenge/signvr0l5dzav6hq0ogownwgw9iynjgcwugixkygqzw": 2,
+    "/.well-known/db-status.php": 2,
+    "/.well-known/pki-validation/index.php": 2,
+    "/.well-known/alfacgiapi/perl.alfa": 2,
+    "/.well-known/alfacgiapi/bash.alfa": 2,
+    "/.well-known/alfacgiapi/py.alfa": 2,
+    "/.well-known/alfa_data/alfacgiapi/perl.alfa": 2,
+    "/.well-known/alfa_data/alfacgiapi/bash.alfa": 2,
+    "/.well-known/alfa_data/alfacgiapi/py.alfa": 2,
+    "/.well-known/acme-challenge/alfacgiapi/perl.alfa": 2,
+    "/.well-known/acme-challenge/alfacgiapi/bash.alfa": 2,
+    "/.well-known/acme-challenge/alfacgiapi/py.alfa": 2,
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/perl.alfa": 2,
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/bash.alfa": 2,
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/py.alfa": 2,
+    "/.well-known/pki-validation/alfacgiapi/perl.alfa": 2,
+    "/.well-known/pki-validation/alfacgiapi/bash.alfa": 2,
+    "/.well-known/pki-validation/alfacgiapi/py.alfa": 2,
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/perl.alfa": 2,
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/bash.alfa": 2,
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/py.alfa": 2,
+    "/.well-known/pki-validation/wp-signup.php": 2,
+    "/.well-known/wp-signup.php": 2,
+    "/.well-known/pki-validation/xmrlpc.php": 2,
+    "/.well-known/acme-challenge/admin.php": 2,
+    "/.well-known/file.php/": 2,
+    "/.well-known/oauth-authorization-server": 2,
+    "/.well-known/pki-validation": 2,
+    "/.well-known/hosting-provider": 2,
+    "/.well-known/acme-challenge/": 2,
+    "/.well-known/acme-challenge/block-supports/": 2,
+    "/.well-known/acme-challenge/muse.php": 2,
+    "/.well-known/bdkr28_61cohkhh.php": 2,
+    "/.well-known/class-wp-http-client.php": 2,
+    "/.well-known/ws.php": 2,
+    "/.well-known/pki-validation/sx.php": 1,
+    "/.well-known/security.txt/": 1,
+    "/.well-known/pki-validation/cloud.php": 1,
+    "/.well-known/acme-challenge/cloud.php": 1,
+    "/.well-known/autoload_classmap.php": 1,
+    "/.well-known/flower.php": 1,
+    "/.well-known/xleet.php": 1,
+    "/.well-known/acme-challenge/flower.php": 1,
+    "/.well-known/acme-challenge/xleet.php": 1,
+    "/.well-known/pki-validation/autoload_classmap.php": 1,
+    "/.well-known/pki-validation/configkzu/jump/0-woodhous/ven-c/ven-us/0-upstartd/": 1,
+    "/.well-known/pki-validation/flower.php": 1,
+    "/.well-known/pki-validation/xleet.php": 1,
+    "/.well-known//checkbox.php": 1,
+    "/.well-known/classwithtostring.php": 1,
+    "/.well-known/file.php": 1,
+    "/.well-known/acme-challenge/about.php": 1,
+    "/.well-known/wp-login.php": 1,
+    "/.well-known/alfacgiapi/index.php": 1,
+    "/.well-known/alfacgiapi/radio.php": 1,
+    "/.well-known/alfacgiapi/404.php": 1,
+    "/.well-known/alfa_data/alfacgiapi/index.php": 1,
+    "/.well-known/alfa_data/alfacgiapi/radio.php": 1,
+    "/.well-known/alfa_data/alfacgiapi/404.php": 1,
+    "/.well-known/acme-challenge/alfacgiapi/index.php": 1,
+    "/.well-known/acme-challenge/alfacgiapi/radio.php": 1,
+    "/.well-known/acme-challenge/alfacgiapi/404.php": 1,
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/index.php": 1,
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/radio.php": 1,
+    "/.well-known/acme-challenge/alfa_data/alfacgiapi/404.php": 1,
+    "/.well-known/pki-validation/alfacgiapi/index.php": 1,
+    "/.well-known/pki-validation/alfacgiapi/radio.php": 1,
+    "/.well-known/pki-validation/alfacgiapi/404.php": 1,
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/index.php": 1,
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/radio.php": 1,
+    "/.well-known/pki-validation/alfa_data/alfacgiapi/404.php": 1,
+    "/.well-known/jwks.json": 1,
+    "/.well-known/host-meta": 1,
+    "/.well-known/host-meta.json": 1,
+    "/.well-known/webfinger": 1,
+    "/.well-known/nodeinfo": 1,
+    "/.well-known/matrix": 1,
+    "/.well-known/acme-challenge": 1,
+    "/.well-known/brave-rewards-verification.txt": 1,
+    "/.well-known/discord": 1,
+    "/.well-known/mta-sts.txt": 1,
+    "/.well-known/ni/": 1,
+    "/.well-known/core": 1,
+    "/.well-known/caldav": 1,
+    "/.well-known/carddav": 1,
+    "/.well-known/est": 1,
+    "/.well-known/hoba": 1,
+    "/.well-known/reload-config": 1,
+    "/.well-known/time": 1,
+    "/.well-known/timezone": 1,
+    "/.well-known/void": 1,
+    "/.well-known/keybase.txt": 1,
+    "/.well-known/matrix/client": 1,
+    "/.well-known/matrix/server": 1,
+    "/.well-known/pki-validation/admin.php": 1,
+    "/.well-known/http-message-signatures-directory": 1,
+    "/.well-known/api-catalog": 1,
+    "/.well-known/agent-skills/index.json": 1,
+    "/.well-known/acp.json": 1,
+    "/.well-known/agents.json": 1,
+    "/.well-known/ai-catalog.json": 1,
+    "/.well-known/mcp/server-card.json": 1,
+    "/.well-known/mcp.json": 1,
+    "/.well-known/mcp-server.json": 1,
+    "/.well-known/agent.json": 1,
+    "/.well-known/agent-card.json": 1,
+    "/.well-known/webmcp": 1,
+    "/.well-known/webmcp.json": 1,
+    "/.well-known/radio.php": 1
+  },
+  "ai_referers": {
+    "visits": {
+      "ChatGPT": 38,
+      "Perplexity": 1,
+      "Gemini": 9
+    },
+    "landing_pages": {},
+    "landing_pages_withheld": {
+      "paths_withheld": 21,
+      "paths_withheld_by_source": {
+        "ChatGPT": 15,
+        "Perplexity": 1,
+        "Gemini": 5
+      },
+      "reason": "Les chemins d'atterrissage sont des slugs d'articles et des references produit. Ils se recherchent tels quels, et une seule recherche nomme le site. Ce corpus est anonymise par sa FORME, jamais par son nom : publier ces chemins annulerait cet anonymat. Les comptes sont conserves, les chemins ne sont pas publies. Le nombre de visites par source (ai_referers.visits), la tendance par jour (ai_referers.by_day) et le comptage hors navigateur (ai_referers.same_referer_on_non_browser_ua) sont publies a l'identique."
+    },
+    "by_day": {
+      "ChatGPT": {
+        "2026-07-21": 4,
+        "2026-07-23": 9,
+        "2026-07-24": 3,
+        "2026-07-25": 1,
+        "2026-07-27": 3,
+        "2026-07-28": 2,
+        "2026-07-29": 3,
+        "2026-07-30": 2,
+        "2026-07-31": 3,
+        "2026-08-01": 7,
+        "2026-08-03": 1
+      },
+      "Perplexity": {
+        "2026-07-30": 1
+      },
+      "Gemini": {
+        "2026-07-22": 2,
+        "2026-07-23": 5,
+        "2026-07-24": 1,
+        "2026-07-25": 1
+      }
+    },
+    "same_referer_on_non_browser_ua": {}
+  },
+  "scanner_signature_paths": {
+    "/.env": 562,
+    "/.git/config": 120,
+    "/.env.local": 97,
+    "/.env.production": 88,
+    "/wp-login.php": 81,
+    "/api/.env": 79,
+    "/.env.prod": 71,
+    "/wp-content/uploads/": 69,
+    "/backend/.env": 68,
+    "/actuator/env": 68,
+    "/app/.env": 67,
+    "/.env.bak": 65,
+    "/.env.old": 63,
+    "/.aws/credentials": 63,
+    "/.env.backup": 60,
+    "/.env.development": 59,
+    "/wp-content/plugins/hellopress/wp_filemanager.php": 56,
+    "/.git/head": 56,
+    "/.env.staging": 54,
+    "/config.json": 54,
+    "/.env.example": 52,
+    "/vendor/phpunit/phpunit/src/util/php/eval-stdin.php": 51,
+    "/wp-content/": 47,
+    "/laravel/vendor/phpunit/phpunit/src/util/php/eval-stdin.php": 44,
+    "/vendor/phpunit/phpunit/util/php/eval-stdin.php": 43,
+    "/lib/vendor/phpunit/phpunit/src/util/php/eval-stdin.php": 43,
+    "/yii/vendor/phpunit/phpunit/src/util/php/eval-stdin.php": 43,
+    "/zend/vendor/phpunit/phpunit/src/util/php/eval-stdin.php": 43,
+    "/laravel/.env": 42,
+    "/.env.save": 42,
+    "/wp-content/themes/index.php": 41,
+    "/wp-content/admin.php": 40,
+    "/wp-admin/": 38,
+    "/wp-admin/js/": 38,
+    "/admin/.env": 37,
+    "/core/.env": 36,
+    "/server-status": 36,
+    "/wp-admin/css/colors/modern/": 33,
+    "/.env.dev": 31,
+    "/wp-content/index.php": 31
+  },
+  "unclassified_user_agents": {
+    "meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)": 95549,
+    "facebookexternalhit/1.1 (+http://www.facebook.com/externalhit_uatext.php)": 85829,
+    "axios/1.6.7": 85372,
+    "Mozilla/5.0+(compatible; UptimeRobot/2.0; http://www.uptimerobot.com/)": 72758,
+    "pewpew": 45598,
+    "Screaming Frog SEO Spider/20.3": 38802,
+    "curl/8.7.1": 23111,
+    "Mozilla/5.0 (compatible; crawler)": 4508,
+    "NetworkingExtension/8624.2.5.10.8 Network/5812.122.1 iOS/26.5.2": 3908,
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; SleepBot/1.0; +http://sleepbot.com/) Chrome/131.0.0.0 Safari/537.36": 3907,
+    "Mozilla/5.0 (compatible; IbouBot/1.0; +bot@ibou.io; +https://ibou.io/iboubot.html)": 3792,
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 3511,
+    "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:72.0) Gecko/20100101 Firefox/72.0 (compatible; [nvidia]-[psirt@nvidia.com]-[nspect-i05s-fieu]-[nvidiabot]; +https://github.com/rom1504/img2dataset)": 3392,
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_11_1) AppleWebKit/601.2.4 (KHTML, like Gecko) Version/9.0.1 Safari/601.2.4 facebookexternalhit/1.1 Facebot Twitterbot/1.0": 2325,
+    "Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko); compatible; ShapBot/0.1.0": 2203,
+    "Mozilla/5.0 (compatible; DotBot/1.2; +https://opensiteexplorer.org/dotbot; help@moz.com)": 2122,
+    "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 1829,
+    "NetworkingExtension/8624.2.5.10.4 Network/5812.122.1 iOS/26.5": 1579,
+    "libredtail-http": 932,
+    "WhatsApp/3.0.0.0 A": 924,
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1 (compatible; meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing": 896,
+    "WhatsApp/2.23.20.0": 802,
+    "Mozilla/5.0 (iPhone; CPU iPhone OS 6_0 like Mac OS X) AppleWebKit/536.26 (KHTML, like Gecko) Version/6.0 Mobile/10A5376e Safari/8536.25 (compatible; SiteAuditBot/0.97; +http://www.semrush.com/bot.html)": 742,
+    "Mozilla/5.0 (compatible; IAM-Research-Bot/1.0; +https://iam-research.fgribreau.com; rust@fgribreau.com)": 719,
+    "node": 572,
+    "Mozilla/5.0 (compatible; MJ12bot/v1.4.8; http://mj12bot.com/)": 552,
+    "l9explore/1.2.2": 539,
+    "okhttp/4.9.2": 450,
+    "Chrome Privacy Preserving Prefetch Proxy": 393,
+    "Mozilla/5.0 (compatible; DataForSeoBot/1.0; +https://dataforseo.com/dataforseo-bot)": 378,
+    "StrongWind Security Research Scanner (https://scan.strongwind.dev)": 378,
+    "Mozilla/5.0 (compatible; ExaSearchBot/1.0; +https://exa.ai/bot)": 358,
+    "Go-http-client/1.1": 350,
+    "Mozilla/5.0 (compatible; Sansec Security Monitor/1.0; +https://sansec.io/monitor)": 322,
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 320,
+    "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 (compatible; meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler))": 316,
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0 (compatible; meta-externalads/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/cr": 277,
+    "com.apple.AuthenticationServicesCore.AuthenticationServicesAgent/8624.2.5.10.8 CFNetwork/3860.600.12 Darwin/25.5.0": 261,
+    "facebookcatalog/1.0": 248,
+    "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity": 189
+  }
+}

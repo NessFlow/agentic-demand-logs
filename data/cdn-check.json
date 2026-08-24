@@ -1,0 +1,50 @@
+{
+  "A": {
+    "addresses_in_frontal_ranges": 44,
+    "checked_at": "2026-08-23T12:57:52+00:00",
+    "corpus": "A",
+    "distinct_addresses": 451,
+    "prefixes_loaded": 22,
+    "ranges_files": [
+      "cloudflare-v4.txt",
+      "cloudflare-v6.txt"
+    ],
+    "requests_examined": 3763,
+    "requests_in_frontal_ranges": 127,
+    "sample_limit": 400000,
+    "share_addresses": 0.097561,
+    "share_requests": 0.03375
+  },
+  "B": {
+    "addresses_in_frontal_ranges": 4,
+    "checked_at": "2026-08-23T12:57:53+00:00",
+    "corpus": "B",
+    "distinct_addresses": 14498,
+    "prefixes_loaded": 22,
+    "ranges_files": [
+      "cloudflare-v4.txt",
+      "cloudflare-v6.txt"
+    ],
+    "requests_examined": 400000,
+    "requests_in_frontal_ranges": 8,
+    "sample_limit": 400000,
+    "share_addresses": 0.000276,
+    "share_requests": 2e-05
+  },
+  "C": {
+    "addresses_in_frontal_ranges": 32,
+    "checked_at": "2026-08-23T12:57:55+00:00",
+    "corpus": "C",
+    "distinct_addresses": 39217,
+    "prefixes_loaded": 22,
+    "ranges_files": [
+      "cloudflare-v4.txt",
+      "cloudflare-v6.txt"
+    ],
+    "requests_examined": 400000,
+    "requests_in_frontal_ranges": 1453,
+    "sample_limit": 400000,
+    "share_addresses": 0.000816,
+    "share_requests": 0.003632
+  }
+}
